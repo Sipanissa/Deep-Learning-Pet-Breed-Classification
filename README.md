@@ -4,6 +4,15 @@ Masterprojekt im Modul *Deep Learning for Computer Vision*, Hochschule Bielefeld
 
 **Autoren:** Sipan Issa, Fadi Alturk
 
+> **Zwei Stationen in diesem Repository.** Diese Seite beschreibt **Station 1 (Adaptation)**: Linear Probing, LoRA und ResNet18-Fine-Tuning. **Station 2 (Wissensdestillation und Kompression)**, also die Destillation des LoRA-ViT-B/16 in DeiT-Tiny mit Effizienzmessung, liegt vollständig im Ordner [`station2/`](station2/README.md) mit eigener README, Dokumentation und Paper.
+>
+> | Station | Code | Ergebnisse | Paper | Abhängigkeiten |
+> |---|---|---|---|---|
+> | Station 1 (Adaptation) | `src/`, `tools/` | `results/` | [`bericht/Meilenstein1_Issa_Alturk.pdf`](bericht/Meilenstein1_Issa_Alturk.pdf) | `requirements.txt` |
+> | Station 2 (Kompression) | `station2/src/` | `station2/results/` | [`station2/bericht/Meilenstein2_Issa_Alturk.pdf`](station2/bericht/Meilenstein2_Issa_Alturk.pdf) | `station2/requirements.txt` |
+>
+> Station 1 liegt bewusst im Hauptordner. Station 2 nutzt ihre Module (`src/`), den Teacher und den Datensatz (`data/`) über feste Pfade; ein Verschieben würde beide Stationen und den Bezug zu den Prüfprotokollen brechen.
+
 ## Worum es geht
 
 Wir vergleichen drei Wege, vortrainierte Modelle an zehn Tierrassen anzupassen:
@@ -91,9 +100,10 @@ Deep-Learning-Pet-Breed-Classification/
 ├── data/
 │   ├── final_splits/                      ursprüngliche Aufteilung mit den 999 Testbildern
 │   └── dataset_expansion/                 Beschreibung der Datensatzversionen
-└── results/
-    ├── 20261106T110038Z_15000/seed_42/    Konfiguration und Verlauf je Lauf
-    └── praktikum1_station1_adaptation/    Berichte, Diagramme, Testergebnisse
+├── results/
+│   ├── 20261106T110038Z_15000/seed_42/    Konfiguration und Verlauf je Lauf
+│   └── praktikum1_station1_adaptation/    Berichte, Diagramme, Testergebnisse
+└── station2/                              Station 2: Wissensdestillation (siehe station2/README.md)
 ```
 
 Ältere Berichte unter `results/` nennen die Skripte noch ohne `src/`. Sie beschreiben den Stand ihrer Entstehung und wurden nicht geändert.

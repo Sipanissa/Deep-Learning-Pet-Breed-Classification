@@ -1,0 +1,2129 @@
+{
+  "modelle": {
+    "T1_getrennt": {
+      "modell": "T1",
+      "variante": "getrennt",
+      "state_sha256": "3db7d41a20297f1b1eadd1c2410b1ea90fcc3025a110fc8fa38372a948e699b8",
+      "parameter": 85953802,
+      "trainierbar_training": 155146,
+      "buffer_float32": 0,
+      "buffer_int64": 0,
+      "fp32_groesse_bytes": 343815208,
+      "fp32_groesse_MB": 343.815208,
+      "fp32_groesse_MiB": 327.88773345947266,
+      "cpu_dml_max_delta": 1.5497207641601562e-06,
+      "cpu_fallback_warnungen": 0,
+      "warnungsanzahl": 0,
+      "probe_10_durchlaeufe_s": 0.19330390001414344,
+      "flop_zaehlung_form": "wie geladen",
+      "flops_batch1": 35184233472,
+      "flops_batch8": 281473867776,
+      "GFLOPs": 35.184233472,
+      "GMACs": 17.592116736,
+      "patch_MACs": null,
+      "literatur_GMACs": 17.6,
+      "literatur_abweichung_rel": -0.0004479127272727368,
+      "flop_aufschluesselung": {
+        "Global": {
+          "aten.convolution": 231211008,
+          "aten.addmm": 33464269824,
+          "aten.mm": 58097664,
+          "aten.bmm": 1430654976
+        },
+        "VisionTransformer": {
+          "aten.convolution": 231211008,
+          "aten.addmm": 33464269824,
+          "aten.mm": 58097664,
+          "aten.bmm": 1430654976
+        },
+        "VisionTransformer.conv_proj": {
+          "aten.convolution": 231211008
+        },
+        "VisionTransformer.encoder.layers.encoder_layer_0.self_attention": {
+          "aten.addmm": 929562624,
+          "aten.mm": 4841472,
+          "aten.bmm": 119221248
+        },
+        "VisionTransformer.encoder.layers": {
+          "aten.addmm": 33464254464,
+          "aten.mm": 58097664,
+          "aten.bmm": 1430654976
+        },
+        "VisionTransformer.encoder": {
+          "aten.addmm": 33464254464,
+          "aten.mm": 58097664,
+          "aten.bmm": 1430654976
+        },
+        "VisionTransformer.encoder.layers.encoder_layer_0": {
+          "aten.addmm": 2788687872,
+          "aten.mm": 4841472,
+          "aten.bmm": 119221248
+        },
+        "VisionTransformer.encoder.layers.encoder_layer_0.self_attention.out_proj": {
+          "aten.addmm": 232390656
+        },
+        "VisionTransformer.encoder.layers.encoder_layer_0.mlp.0": {
+          "aten.addmm": 929562624
+        },
+        "VisionTransformer.encoder.layers.encoder_layer_0.mlp": {
+          "aten.addmm": 1859125248
+        },
+        "VisionTransformer.encoder.layers.encoder_layer_0.mlp.3": {
+          "aten.addmm": 929562624
+        },
+        "VisionTransformer.encoder.layers.encoder_layer_1.self_attention": {
+          "aten.addmm": 929562624,
+          "aten.mm": 4841472,
+          "aten.bmm": 119221248
+        },
+        "VisionTransformer.encoder.layers.encoder_layer_1": {
+          "aten.addmm": 2788687872,
+          "aten.mm": 4841472,
+          "aten.bmm": 119221248
+        },
+        "VisionTransformer.encoder.layers.encoder_layer_1.self_attention.out_proj": {
+          "aten.addmm": 232390656
+        },
+        "VisionTransformer.encoder.layers.encoder_layer_1.mlp.0": {
+          "aten.addmm": 929562624
+        },
+        "VisionTransformer.encoder.layers.encoder_layer_1.mlp": {
+          "aten.addmm": 1859125248
+        },
+        "VisionTransformer.encoder.layers.encoder_layer_1.mlp.3": {
+          "aten.addmm": 929562624
+        },
+        "VisionTransformer.encoder.layers.encoder_layer_2": {
+          "aten.addmm": 2788687872,
+          "aten.mm": 4841472,
+          "aten.bmm": 119221248
+        },
+        "VisionTransformer.encoder.layers.encoder_layer_2.self_attention": {
+          "aten.addmm": 929562624,
+          "aten.mm": 4841472,
+          "aten.bmm": 119221248
+        },
+        "VisionTransformer.encoder.layers.encoder_layer_2.self_attention.out_proj": {
+          "aten.addmm": 232390656
+        },
+        "VisionTransformer.encoder.layers.encoder_layer_2.mlp.0": {
+          "aten.addmm": 929562624
+        },
+        "VisionTransformer.encoder.layers.encoder_layer_2.mlp": {
+          "aten.addmm": 1859125248
+        },
+        "VisionTransformer.encoder.layers.encoder_layer_2.mlp.3": {
+          "aten.addmm": 929562624
+        },
+        "VisionTransformer.encoder.layers.encoder_layer_3": {
+          "aten.addmm": 2788687872,
+          "aten.mm": 4841472,
+          "aten.bmm": 119221248
+        },
+        "VisionTransformer.encoder.layers.encoder_layer_3.self_attention": {
+          "aten.addmm": 929562624,
+          "aten.mm": 4841472,
+          "aten.bmm": 119221248
+        },
+        "VisionTransformer.encoder.layers.encoder_layer_3.self_attention.out_proj": {
+          "aten.addmm": 232390656
+        },
+        "VisionTransformer.encoder.layers.encoder_layer_3.mlp.0": {
+          "aten.addmm": 929562624
+        },
+        "VisionTransformer.encoder.layers.encoder_layer_3.mlp": {
+          "aten.addmm": 1859125248
+        },
+        "VisionTransformer.encoder.layers.encoder_layer_3.mlp.3": {
+          "aten.addmm": 929562624
+        },
+        "VisionTransformer.encoder.layers.encoder_layer_4.self_attention": {
+          "aten.addmm": 929562624,
+          "aten.mm": 4841472,
+          "aten.bmm": 119221248
+        },
+        "VisionTransformer.encoder.layers.encoder_layer_4": {
+          "aten.addmm": 2788687872,
+          "aten.mm": 4841472,
+          "aten.bmm": 119221248
+        },
+        "VisionTransformer.encoder.layers.encoder_layer_4.self_attention.out_proj": {
+          "aten.addmm": 232390656
+        },
+        "VisionTransformer.encoder.layers.encoder_layer_4.mlp.0": {
+          "aten.addmm": 929562624
+        },
+        "VisionTransformer.encoder.layers.encoder_layer_4.mlp": {
+          "aten.addmm": 1859125248
+        },
+        "VisionTransformer.encoder.layers.encoder_layer_4.mlp.3": {
+          "aten.addmm": 929562624
+        },
+        "VisionTransformer.encoder.layers.encoder_layer_5.self_attention": {
+          "aten.addmm": 929562624,
+          "aten.mm": 4841472,
+          "aten.bmm": 119221248
+        },
+        "VisionTransformer.encoder.layers.encoder_layer_5": {
+          "aten.addmm": 2788687872,
+          "aten.mm": 4841472,
+          "aten.bmm": 119221248
+        },
+        "VisionTransformer.encoder.layers.encoder_layer_5.self_attention.out_proj": {
+          "aten.addmm": 232390656
+        },
+        "VisionTransformer.encoder.layers.encoder_layer_5.mlp": {
+          "aten.addmm": 1859125248
+        },
+        "VisionTransformer.encoder.layers.encoder_layer_5.mlp.0": {
+          "aten.addmm": 929562624
+        },
+        "VisionTransformer.encoder.layers.encoder_layer_5.mlp.3": {
+          "aten.addmm": 929562624
+        },
+        "VisionTransformer.encoder.layers.encoder_layer_6": {
+          "aten.addmm": 2788687872,
+          "aten.mm": 4841472,
+          "aten.bmm": 119221248
+        },
+        "VisionTransformer.encoder.layers.encoder_layer_6.self_attention": {
+          "aten.addmm": 929562624,
+          "aten.mm": 4841472,
+          "aten.bmm": 119221248
+        },
+        "VisionTransformer.encoder.layers.encoder_layer_6.self_attention.out_proj": {
+          "aten.addmm": 232390656
+        },
+        "VisionTransformer.encoder.layers.encoder_layer_6.mlp.0": {
+          "aten.addmm": 929562624
+        },
+        "VisionTransformer.encoder.layers.encoder_layer_6.mlp": {
+          "aten.addmm": 1859125248
+        },
+        "VisionTransformer.encoder.layers.encoder_layer_6.mlp.3": {
+          "aten.addmm": 929562624
+        },
+        "VisionTransformer.encoder.layers.encoder_layer_7": {
+          "aten.addmm": 2788687872,
+          "aten.mm": 4841472,
+          "aten.bmm": 119221248
+        },
+        "VisionTransformer.encoder.layers.encoder_layer_7.self_attention": {
+          "aten.addmm": 929562624,
+          "aten.mm": 4841472,
+          "aten.bmm": 119221248
+        },
+        "VisionTransformer.encoder.layers.encoder_layer_7.self_attention.out_proj": {
+          "aten.addmm": 232390656
+        },
+        "VisionTransformer.encoder.layers.encoder_layer_7.mlp": {
+          "aten.addmm": 1859125248
+        },
+        "VisionTransformer.encoder.layers.encoder_layer_7.mlp.0": {
+          "aten.addmm": 929562624
+        },
+        "VisionTransformer.encoder.layers.encoder_layer_7.mlp.3": {
+          "aten.addmm": 929562624
+        },
+        "VisionTransformer.encoder.layers.encoder_layer_8.self_attention": {
+          "aten.addmm": 929562624,
+          "aten.mm": 4841472,
+          "aten.bmm": 119221248
+        },
+        "VisionTransformer.encoder.layers.encoder_layer_8": {
+          "aten.addmm": 2788687872,
+          "aten.mm": 4841472,
+          "aten.bmm": 119221248
+        },
+        "VisionTransformer.encoder.layers.encoder_layer_8.self_attention.out_proj": {
+          "aten.addmm": 232390656
+        },
+        "VisionTransformer.encoder.layers.encoder_layer_8.mlp.0": {
+          "aten.addmm": 929562624
+        },
+        "VisionTransformer.encoder.layers.encoder_layer_8.mlp": {
+          "aten.addmm": 1859125248
+        },
+        "VisionTransformer.encoder.layers.encoder_layer_8.mlp.3": {
+          "aten.addmm": 929562624
+        },
+        "VisionTransformer.encoder.layers.encoder_layer_9.self_attention": {
+          "aten.addmm": 929562624,
+          "aten.mm": 4841472,
+          "aten.bmm": 119221248
+        },
+        "VisionTransformer.encoder.layers.encoder_layer_9": {
+          "aten.addmm": 2788687872,
+          "aten.mm": 4841472,
+          "aten.bmm": 119221248
+        },
+        "VisionTransformer.encoder.layers.encoder_layer_9.self_attention.out_proj": {
+          "aten.addmm": 232390656
+        },
+        "VisionTransformer.encoder.layers.encoder_layer_9.mlp.0": {
+          "aten.addmm": 929562624
+        },
+        "VisionTransformer.encoder.layers.encoder_layer_9.mlp": {
+          "aten.addmm": 1859125248
+        },
+        "VisionTransformer.encoder.layers.encoder_layer_9.mlp.3": {
+          "aten.addmm": 929562624
+        },
+        "VisionTransformer.encoder.layers.encoder_layer_10": {
+          "aten.addmm": 2788687872,
+          "aten.mm": 4841472,
+          "aten.bmm": 119221248
+        },
+        "VisionTransformer.encoder.layers.encoder_layer_10.self_attention": {
+          "aten.addmm": 929562624,
+          "aten.mm": 4841472,
+          "aten.bmm": 119221248
+        },
+        "VisionTransformer.encoder.layers.encoder_layer_10.self_attention.out_proj": {
+          "aten.addmm": 232390656
+        },
+        "VisionTransformer.encoder.layers.encoder_layer_10.mlp.0": {
+          "aten.addmm": 929562624
+        },
+        "VisionTransformer.encoder.layers.encoder_layer_10.mlp": {
+          "aten.addmm": 1859125248
+        },
+        "VisionTransformer.encoder.layers.encoder_layer_10.mlp.3": {
+          "aten.addmm": 929562624
+        },
+        "VisionTransformer.encoder.layers.encoder_layer_11": {
+          "aten.addmm": 2788687872,
+          "aten.mm": 4841472,
+          "aten.bmm": 119221248
+        },
+        "VisionTransformer.encoder.layers.encoder_layer_11.self_attention": {
+          "aten.addmm": 929562624,
+          "aten.mm": 4841472,
+          "aten.bmm": 119221248
+        },
+        "VisionTransformer.encoder.layers.encoder_layer_11.self_attention.out_proj": {
+          "aten.addmm": 232390656
+        },
+        "VisionTransformer.encoder.layers.encoder_layer_11.mlp.0": {
+          "aten.addmm": 929562624
+        },
+        "VisionTransformer.encoder.layers.encoder_layer_11.mlp": {
+          "aten.addmm": 1859125248
+        },
+        "VisionTransformer.encoder.layers.encoder_layer_11.mlp.3": {
+          "aten.addmm": 929562624
+        },
+        "VisionTransformer.heads": {
+          "aten.addmm": 15360
+        },
+        "VisionTransformer.heads.head": {
+          "aten.addmm": 15360
+        }
+      },
+      "state_dict_bytes": 343890018,
+      "state_dict_MB": 343.890018,
+      "vorhandener_checkpoint_bytes": 639020,
+      "checkpoint_typ": "LoRA + Kopf",
+      "basisdatei_bytes": 346328529
+    },
+    "T2_merged": {
+      "modell": "T2",
+      "variante": "merged",
+      "state_sha256": "c5ebf25b4c292a32259600551900f79c0141eab59854b4d8e6281a939403b252",
+      "parameter": 85806346,
+      "trainierbar_training": null,
+      "buffer_float32": 0,
+      "buffer_int64": 0,
+      "fp32_groesse_bytes": 343225384,
+      "fp32_groesse_MB": 343.225384,
+      "fp32_groesse_MiB": 327.32523345947266,
+      "t1_t2_aequivalenz": {
+        "t1_t2_max_delta": 6.258487701416016e-07,
+        "cpu_dml_max_delta": 1.3709068298339844e-06,
+        "cpu_fallback_warnungen": 0,
+        "warnungsanzahl": 0,
+        "probe_10_durchlaeufe_s": 0.17387090000556782,
+        "native_versuch_fehler": [
+          "native: RuntimeError"
+        ]
+      },
+      "cpu_dml_max_delta": 1.3709068298339844e-06,
+      "cpu_fallback_warnungen": 0,
+      "warnungsanzahl": 0,
+      "probe_10_durchlaeufe_s": 0.16743059997679666,
+      "flop_zaehlung_form": "explizit",
+      "flops_batch1": 35126135808,
+      "flops_batch8": 281009086464,
+      "GFLOPs": 35.126135808,
+      "GMACs": 17.563067904,
+      "patch_MACs": null,
+      "literatur_GMACs": 17.6,
+      "literatur_abweichung_rel": -0.0020984145454545633,
+      "flop_aufschluesselung": {
+        "Global": {
+          "aten.convolution": 231211008,
+          "aten.addmm": 33464269824,
+          "aten.bmm": 1430654976
+        },
+        "VisionTransformer": {
+          "aten.convolution": 231211008,
+          "aten.addmm": 33464269824,
+          "aten.bmm": 1430654976
+        },
+        "VisionTransformer.conv_proj": {
+          "aten.convolution": 231211008
+        },
+        "VisionTransformer.encoder.layers.encoder_layer_0.self_attention": {
+          "aten.addmm": 929562624,
+          "aten.bmm": 119221248
+        },
+        "VisionTransformer.encoder.layers": {
+          "aten.addmm": 33464254464,
+          "aten.bmm": 1430654976
+        },
+        "VisionTransformer.encoder": {
+          "aten.addmm": 33464254464,
+          "aten.bmm": 1430654976
+        },
+        "VisionTransformer.encoder.layers.encoder_layer_0": {
+          "aten.addmm": 2788687872,
+          "aten.bmm": 119221248
+        },
+        "VisionTransformer.encoder.layers.encoder_layer_0.self_attention.out_proj": {
+          "aten.addmm": 232390656
+        },
+        "VisionTransformer.encoder.layers.encoder_layer_0.mlp.0": {
+          "aten.addmm": 929562624
+        },
+        "VisionTransformer.encoder.layers.encoder_layer_0.mlp": {
+          "aten.addmm": 1859125248
+        },
+        "VisionTransformer.encoder.layers.encoder_layer_0.mlp.3": {
+          "aten.addmm": 929562624
+        },
+        "VisionTransformer.encoder.layers.encoder_layer_1.self_attention": {
+          "aten.addmm": 929562624,
+          "aten.bmm": 119221248
+        },
+        "VisionTransformer.encoder.layers.encoder_layer_1": {
+          "aten.addmm": 2788687872,
+          "aten.bmm": 119221248
+        },
+        "VisionTransformer.encoder.layers.encoder_layer_1.self_attention.out_proj": {
+          "aten.addmm": 232390656
+        },
+        "VisionTransformer.encoder.layers.encoder_layer_1.mlp.0": {
+          "aten.addmm": 929562624
+        },
+        "VisionTransformer.encoder.layers.encoder_layer_1.mlp": {
+          "aten.addmm": 1859125248
+        },
+        "VisionTransformer.encoder.layers.encoder_layer_1.mlp.3": {
+          "aten.addmm": 929562624
+        },
+        "VisionTransformer.encoder.layers.encoder_layer_2": {
+          "aten.addmm": 2788687872,
+          "aten.bmm": 119221248
+        },
+        "VisionTransformer.encoder.layers.encoder_layer_2.self_attention": {
+          "aten.addmm": 929562624,
+          "aten.bmm": 119221248
+        },
+        "VisionTransformer.encoder.layers.encoder_layer_2.self_attention.out_proj": {
+          "aten.addmm": 232390656
+        },
+        "VisionTransformer.encoder.layers.encoder_layer_2.mlp.0": {
+          "aten.addmm": 929562624
+        },
+        "VisionTransformer.encoder.layers.encoder_layer_2.mlp": {
+          "aten.addmm": 1859125248
+        },
+        "VisionTransformer.encoder.layers.encoder_layer_2.mlp.3": {
+          "aten.addmm": 929562624
+        },
+        "VisionTransformer.encoder.layers.encoder_layer_3": {
+          "aten.addmm": 2788687872,
+          "aten.bmm": 119221248
+        },
+        "VisionTransformer.encoder.layers.encoder_layer_3.self_attention": {
+          "aten.addmm": 929562624,
+          "aten.bmm": 119221248
+        },
+        "VisionTransformer.encoder.layers.encoder_layer_3.self_attention.out_proj": {
+          "aten.addmm": 232390656
+        },
+        "VisionTransformer.encoder.layers.encoder_layer_3.mlp.0": {
+          "aten.addmm": 929562624
+        },
+        "VisionTransformer.encoder.layers.encoder_layer_3.mlp": {
+          "aten.addmm": 1859125248
+        },
+        "VisionTransformer.encoder.layers.encoder_layer_3.mlp.3": {
+          "aten.addmm": 929562624
+        },
+        "VisionTransformer.encoder.layers.encoder_layer_4.self_attention": {
+          "aten.addmm": 929562624,
+          "aten.bmm": 119221248
+        },
+        "VisionTransformer.encoder.layers.encoder_layer_4": {
+          "aten.addmm": 2788687872,
+          "aten.bmm": 119221248
+        },
+        "VisionTransformer.encoder.layers.encoder_layer_4.self_attention.out_proj": {
+          "aten.addmm": 232390656
+        },
+        "VisionTransformer.encoder.layers.encoder_layer_4.mlp.0": {
+          "aten.addmm": 929562624
+        },
+        "VisionTransformer.encoder.layers.encoder_layer_4.mlp": {
+          "aten.addmm": 1859125248
+        },
+        "VisionTransformer.encoder.layers.encoder_layer_4.mlp.3": {
+          "aten.addmm": 929562624
+        },
+        "VisionTransformer.encoder.layers.encoder_layer_5.self_attention": {
+          "aten.addmm": 929562624,
+          "aten.bmm": 119221248
+        },
+        "VisionTransformer.encoder.layers.encoder_layer_5": {
+          "aten.addmm": 2788687872,
+          "aten.bmm": 119221248
+        },
+        "VisionTransformer.encoder.layers.encoder_layer_5.self_attention.out_proj": {
+          "aten.addmm": 232390656
+        },
+        "VisionTransformer.encoder.layers.encoder_layer_5.mlp": {
+          "aten.addmm": 1859125248
+        },
+        "VisionTransformer.encoder.layers.encoder_layer_5.mlp.0": {
+          "aten.addmm": 929562624
+        },
+        "VisionTransformer.encoder.layers.encoder_layer_5.mlp.3": {
+          "aten.addmm": 929562624
+        },
+        "VisionTransformer.encoder.layers.encoder_layer_6": {
+          "aten.addmm": 2788687872,
+          "aten.bmm": 119221248
+        },
+        "VisionTransformer.encoder.layers.encoder_layer_6.self_attention": {
+          "aten.addmm": 929562624,
+          "aten.bmm": 119221248
+        },
+        "VisionTransformer.encoder.layers.encoder_layer_6.self_attention.out_proj": {
+          "aten.addmm": 232390656
+        },
+        "VisionTransformer.encoder.layers.encoder_layer_6.mlp.0": {
+          "aten.addmm": 929562624
+        },
+        "VisionTransformer.encoder.layers.encoder_layer_6.mlp": {
+          "aten.addmm": 1859125248
+        },
+        "VisionTransformer.encoder.layers.encoder_layer_6.mlp.3": {
+          "aten.addmm": 929562624
+        },
+        "VisionTransformer.encoder.layers.encoder_layer_7": {
+          "aten.addmm": 2788687872,
+          "aten.bmm": 119221248
+        },
+        "VisionTransformer.encoder.layers.encoder_layer_7.self_attention": {
+          "aten.addmm": 929562624,
+          "aten.bmm": 119221248
+        },
+        "VisionTransformer.encoder.layers.encoder_layer_7.self_attention.out_proj": {
+          "aten.addmm": 232390656
+        },
+        "VisionTransformer.encoder.layers.encoder_layer_7.mlp": {
+          "aten.addmm": 1859125248
+        },
+        "VisionTransformer.encoder.layers.encoder_layer_7.mlp.0": {
+          "aten.addmm": 929562624
+        },
+        "VisionTransformer.encoder.layers.encoder_layer_7.mlp.3": {
+          "aten.addmm": 929562624
+        },
+        "VisionTransformer.encoder.layers.encoder_layer_8.self_attention": {
+          "aten.addmm": 929562624,
+          "aten.bmm": 119221248
+        },
+        "VisionTransformer.encoder.layers.encoder_layer_8": {
+          "aten.addmm": 2788687872,
+          "aten.bmm": 119221248
+        },
+        "VisionTransformer.encoder.layers.encoder_layer_8.self_attention.out_proj": {
+          "aten.addmm": 232390656
+        },
+        "VisionTransformer.encoder.layers.encoder_layer_8.mlp.0": {
+          "aten.addmm": 929562624
+        },
+        "VisionTransformer.encoder.layers.encoder_layer_8.mlp": {
+          "aten.addmm": 1859125248
+        },
+        "VisionTransformer.encoder.layers.encoder_layer_8.mlp.3": {
+          "aten.addmm": 929562624
+        },
+        "VisionTransformer.encoder.layers.encoder_layer_9.self_attention": {
+          "aten.addmm": 929562624,
+          "aten.bmm": 119221248
+        },
+        "VisionTransformer.encoder.layers.encoder_layer_9": {
+          "aten.addmm": 2788687872,
+          "aten.bmm": 119221248
+        },
+        "VisionTransformer.encoder.layers.encoder_layer_9.self_attention.out_proj": {
+          "aten.addmm": 232390656
+        },
+        "VisionTransformer.encoder.layers.encoder_layer_9.mlp.0": {
+          "aten.addmm": 929562624
+        },
+        "VisionTransformer.encoder.layers.encoder_layer_9.mlp": {
+          "aten.addmm": 1859125248
+        },
+        "VisionTransformer.encoder.layers.encoder_layer_9.mlp.3": {
+          "aten.addmm": 929562624
+        },
+        "VisionTransformer.encoder.layers.encoder_layer_10": {
+          "aten.addmm": 2788687872,
+          "aten.bmm": 119221248
+        },
+        "VisionTransformer.encoder.layers.encoder_layer_10.self_attention": {
+          "aten.addmm": 929562624,
+          "aten.bmm": 119221248
+        },
+        "VisionTransformer.encoder.layers.encoder_layer_10.self_attention.out_proj": {
+          "aten.addmm": 232390656
+        },
+        "VisionTransformer.encoder.layers.encoder_layer_10.mlp.0": {
+          "aten.addmm": 929562624
+        },
+        "VisionTransformer.encoder.layers.encoder_layer_10.mlp": {
+          "aten.addmm": 1859125248
+        },
+        "VisionTransformer.encoder.layers.encoder_layer_10.mlp.3": {
+          "aten.addmm": 929562624
+        },
+        "VisionTransformer.encoder.layers.encoder_layer_11": {
+          "aten.addmm": 2788687872,
+          "aten.bmm": 119221248
+        },
+        "VisionTransformer.encoder.layers.encoder_layer_11.self_attention": {
+          "aten.addmm": 929562624,
+          "aten.bmm": 119221248
+        },
+        "VisionTransformer.encoder.layers.encoder_layer_11.self_attention.out_proj": {
+          "aten.addmm": 232390656
+        },
+        "VisionTransformer.encoder.layers.encoder_layer_11.mlp.0": {
+          "aten.addmm": 929562624
+        },
+        "VisionTransformer.encoder.layers.encoder_layer_11.mlp": {
+          "aten.addmm": 1859125248
+        },
+        "VisionTransformer.encoder.layers.encoder_layer_11.mlp.3": {
+          "aten.addmm": 929562624
+        },
+        "VisionTransformer.heads": {
+          "aten.addmm": 15360
+        },
+        "VisionTransformer.heads.head": {
+          "aten.addmm": 15360
+        }
+      },
+      "state_dict_bytes": 343283010,
+      "state_dict_MB": 343.28301,
+      "vorhandener_checkpoint_bytes": 639020,
+      "checkpoint_typ": "LoRA + Kopf (T2 nur abgeleitet)",
+      "basisdatei_bytes": 346328529
+    },
+    "S-E1_lin": {
+      "modell": "S-E1",
+      "variante": "lin",
+      "state_sha256": "9526d3bfc2778f029e079c555d4ba6d2e5b170d7bc2febb0ad8ddc37b4637e7f",
+      "parameter": 5526346,
+      "trainierbar_training": 5526346,
+      "buffer_float32": 0,
+      "buffer_int64": 0,
+      "fp32_groesse_bytes": 22105384,
+      "fp32_groesse_MB": 22.105384,
+      "fp32_groesse_MiB": 21.081336975097656,
+      "lin_conv_max_delta": 1.9073486328125e-06,
+      "cpu_dml_max_delta": 1.7881393432617188e-06,
+      "cpu_fallback_warnungen": 0,
+      "warnungsanzahl": 0,
+      "probe_10_durchlaeufe_s": 0.10028749995399266,
+      "flop_zaehlung_form": "wie geladen",
+      "flops_batch1": 2506986240,
+      "flops_batch8": 20055889920,
+      "GFLOPs": 2.50698624,
+      "GMACs": 1.25349312,
+      "patch_MACs": 28901376.0,
+      "literatur_GMACs": 1.26,
+      "literatur_abweichung_rel": -0.005164190476190544,
+      "flop_aufschluesselung": {
+        "Global": {
+          "aten.addmm": 2149322496,
+          "aten.bmm": 357663744
+        },
+        "VisionTransformer.patch_embed": {
+          "aten.addmm": 57802752
+        },
+        "VisionTransformer": {
+          "aten.addmm": 2149322496,
+          "aten.bmm": 357663744
+        },
+        "VisionTransformer.patch_embed.proj": {
+          "aten.addmm": 57802752
+        },
+        "VisionTransformer.blocks.0": {
+          "aten.addmm": 174292992,
+          "aten.bmm": 29805312
+        },
+        "VisionTransformer.blocks.0.attn": {
+          "aten.addmm": 58097664,
+          "aten.bmm": 29805312
+        },
+        "VisionTransformer.blocks.0.attn.qkv": {
+          "aten.addmm": 43573248
+        },
+        "VisionTransformer.blocks": {
+          "aten.addmm": 2091515904,
+          "aten.bmm": 357663744
+        },
+        "VisionTransformer.blocks.0.attn.proj": {
+          "aten.addmm": 14524416
+        },
+        "VisionTransformer.blocks.0.mlp.fc1": {
+          "aten.addmm": 58097664
+        },
+        "VisionTransformer.blocks.0.mlp": {
+          "aten.addmm": 116195328
+        },
+        "VisionTransformer.blocks.0.mlp.fc2": {
+          "aten.addmm": 58097664
+        },
+        "VisionTransformer.blocks.1": {
+          "aten.addmm": 174292992,
+          "aten.bmm": 29805312
+        },
+        "VisionTransformer.blocks.1.attn": {
+          "aten.addmm": 58097664,
+          "aten.bmm": 29805312
+        },
+        "VisionTransformer.blocks.1.attn.qkv": {
+          "aten.addmm": 43573248
+        },
+        "VisionTransformer.blocks.1.attn.proj": {
+          "aten.addmm": 14524416
+        },
+        "VisionTransformer.blocks.1.mlp": {
+          "aten.addmm": 116195328
+        },
+        "VisionTransformer.blocks.1.mlp.fc1": {
+          "aten.addmm": 58097664
+        },
+        "VisionTransformer.blocks.1.mlp.fc2": {
+          "aten.addmm": 58097664
+        },
+        "VisionTransformer.blocks.2": {
+          "aten.addmm": 174292992,
+          "aten.bmm": 29805312
+        },
+        "VisionTransformer.blocks.2.attn": {
+          "aten.addmm": 58097664,
+          "aten.bmm": 29805312
+        },
+        "VisionTransformer.blocks.2.attn.qkv": {
+          "aten.addmm": 43573248
+        },
+        "VisionTransformer.blocks.2.attn.proj": {
+          "aten.addmm": 14524416
+        },
+        "VisionTransformer.blocks.2.mlp.fc1": {
+          "aten.addmm": 58097664
+        },
+        "VisionTransformer.blocks.2.mlp": {
+          "aten.addmm": 116195328
+        },
+        "VisionTransformer.blocks.2.mlp.fc2": {
+          "aten.addmm": 58097664
+        },
+        "VisionTransformer.blocks.3.attn": {
+          "aten.addmm": 58097664,
+          "aten.bmm": 29805312
+        },
+        "VisionTransformer.blocks.3.attn.qkv": {
+          "aten.addmm": 43573248
+        },
+        "VisionTransformer.blocks.3": {
+          "aten.addmm": 174292992,
+          "aten.bmm": 29805312
+        },
+        "VisionTransformer.blocks.3.attn.proj": {
+          "aten.addmm": 14524416
+        },
+        "VisionTransformer.blocks.3.mlp.fc1": {
+          "aten.addmm": 58097664
+        },
+        "VisionTransformer.blocks.3.mlp": {
+          "aten.addmm": 116195328
+        },
+        "VisionTransformer.blocks.3.mlp.fc2": {
+          "aten.addmm": 58097664
+        },
+        "VisionTransformer.blocks.4": {
+          "aten.addmm": 174292992,
+          "aten.bmm": 29805312
+        },
+        "VisionTransformer.blocks.4.attn.qkv": {
+          "aten.addmm": 43573248
+        },
+        "VisionTransformer.blocks.4.attn": {
+          "aten.addmm": 58097664,
+          "aten.bmm": 29805312
+        },
+        "VisionTransformer.blocks.4.attn.proj": {
+          "aten.addmm": 14524416
+        },
+        "VisionTransformer.blocks.4.mlp": {
+          "aten.addmm": 116195328
+        },
+        "VisionTransformer.blocks.4.mlp.fc1": {
+          "aten.addmm": 58097664
+        },
+        "VisionTransformer.blocks.4.mlp.fc2": {
+          "aten.addmm": 58097664
+        },
+        "VisionTransformer.blocks.5.attn.qkv": {
+          "aten.addmm": 43573248
+        },
+        "VisionTransformer.blocks.5": {
+          "aten.addmm": 174292992,
+          "aten.bmm": 29805312
+        },
+        "VisionTransformer.blocks.5.attn": {
+          "aten.addmm": 58097664,
+          "aten.bmm": 29805312
+        },
+        "VisionTransformer.blocks.5.attn.proj": {
+          "aten.addmm": 14524416
+        },
+        "VisionTransformer.blocks.5.mlp.fc1": {
+          "aten.addmm": 58097664
+        },
+        "VisionTransformer.blocks.5.mlp": {
+          "aten.addmm": 116195328
+        },
+        "VisionTransformer.blocks.5.mlp.fc2": {
+          "aten.addmm": 58097664
+        },
+        "VisionTransformer.blocks.6.attn": {
+          "aten.addmm": 58097664,
+          "aten.bmm": 29805312
+        },
+        "VisionTransformer.blocks.6.attn.qkv": {
+          "aten.addmm": 43573248
+        },
+        "VisionTransformer.blocks.6": {
+          "aten.addmm": 174292992,
+          "aten.bmm": 29805312
+        },
+        "VisionTransformer.blocks.6.attn.proj": {
+          "aten.addmm": 14524416
+        },
+        "VisionTransformer.blocks.6.mlp": {
+          "aten.addmm": 116195328
+        },
+        "VisionTransformer.blocks.6.mlp.fc1": {
+          "aten.addmm": 58097664
+        },
+        "VisionTransformer.blocks.6.mlp.fc2": {
+          "aten.addmm": 58097664
+        },
+        "VisionTransformer.blocks.7.attn": {
+          "aten.addmm": 58097664,
+          "aten.bmm": 29805312
+        },
+        "VisionTransformer.blocks.7": {
+          "aten.addmm": 174292992,
+          "aten.bmm": 29805312
+        },
+        "VisionTransformer.blocks.7.attn.qkv": {
+          "aten.addmm": 43573248
+        },
+        "VisionTransformer.blocks.7.attn.proj": {
+          "aten.addmm": 14524416
+        },
+        "VisionTransformer.blocks.7.mlp.fc1": {
+          "aten.addmm": 58097664
+        },
+        "VisionTransformer.blocks.7.mlp": {
+          "aten.addmm": 116195328
+        },
+        "VisionTransformer.blocks.7.mlp.fc2": {
+          "aten.addmm": 58097664
+        },
+        "VisionTransformer.blocks.8.attn": {
+          "aten.addmm": 58097664,
+          "aten.bmm": 29805312
+        },
+        "VisionTransformer.blocks.8.attn.qkv": {
+          "aten.addmm": 43573248
+        },
+        "VisionTransformer.blocks.8": {
+          "aten.addmm": 174292992,
+          "aten.bmm": 29805312
+        },
+        "VisionTransformer.blocks.8.attn.proj": {
+          "aten.addmm": 14524416
+        },
+        "VisionTransformer.blocks.8.mlp": {
+          "aten.addmm": 116195328
+        },
+        "VisionTransformer.blocks.8.mlp.fc1": {
+          "aten.addmm": 58097664
+        },
+        "VisionTransformer.blocks.8.mlp.fc2": {
+          "aten.addmm": 58097664
+        },
+        "VisionTransformer.blocks.9": {
+          "aten.addmm": 174292992,
+          "aten.bmm": 29805312
+        },
+        "VisionTransformer.blocks.9.attn": {
+          "aten.addmm": 58097664,
+          "aten.bmm": 29805312
+        },
+        "VisionTransformer.blocks.9.attn.qkv": {
+          "aten.addmm": 43573248
+        },
+        "VisionTransformer.blocks.9.attn.proj": {
+          "aten.addmm": 14524416
+        },
+        "VisionTransformer.blocks.9.mlp.fc1": {
+          "aten.addmm": 58097664
+        },
+        "VisionTransformer.blocks.9.mlp": {
+          "aten.addmm": 116195328
+        },
+        "VisionTransformer.blocks.9.mlp.fc2": {
+          "aten.addmm": 58097664
+        },
+        "VisionTransformer.blocks.10.attn.qkv": {
+          "aten.addmm": 43573248
+        },
+        "VisionTransformer.blocks.10": {
+          "aten.addmm": 174292992,
+          "aten.bmm": 29805312
+        },
+        "VisionTransformer.blocks.10.attn": {
+          "aten.addmm": 58097664,
+          "aten.bmm": 29805312
+        },
+        "VisionTransformer.blocks.10.attn.proj": {
+          "aten.addmm": 14524416
+        },
+        "VisionTransformer.blocks.10.mlp.fc1": {
+          "aten.addmm": 58097664
+        },
+        "VisionTransformer.blocks.10.mlp": {
+          "aten.addmm": 116195328
+        },
+        "VisionTransformer.blocks.10.mlp.fc2": {
+          "aten.addmm": 58097664
+        },
+        "VisionTransformer.blocks.11.attn.qkv": {
+          "aten.addmm": 43573248
+        },
+        "VisionTransformer.blocks.11.attn": {
+          "aten.addmm": 58097664,
+          "aten.bmm": 29805312
+        },
+        "VisionTransformer.blocks.11": {
+          "aten.addmm": 174292992,
+          "aten.bmm": 29805312
+        },
+        "VisionTransformer.blocks.11.attn.proj": {
+          "aten.addmm": 14524416
+        },
+        "VisionTransformer.blocks.11.mlp.fc1": {
+          "aten.addmm": 58097664
+        },
+        "VisionTransformer.blocks.11.mlp": {
+          "aten.addmm": 116195328
+        },
+        "VisionTransformer.blocks.11.mlp.fc2": {
+          "aten.addmm": 58097664
+        },
+        "VisionTransformer.head": {
+          "aten.addmm": 3840
+        }
+      },
+      "state_dict_bytes": 22160962,
+      "state_dict_MB": 22.160962,
+      "vorhandener_checkpoint_bytes": 22151490,
+      "checkpoint_typ": "vollständiger Trainingscheckpoint",
+      "basisdatei_bytes": null
+    },
+    "S-E1_conv": {
+      "modell": "S-E1",
+      "variante": "conv",
+      "state_sha256": "9526d3bfc2778f029e079c555d4ba6d2e5b170d7bc2febb0ad8ddc37b4637e7f",
+      "parameter": 5526346,
+      "trainierbar_training": 5526346,
+      "buffer_float32": 0,
+      "buffer_int64": 0,
+      "fp32_groesse_bytes": 22105384,
+      "fp32_groesse_MB": 22.105384,
+      "fp32_groesse_MiB": 21.081336975097656,
+      "lin_conv_max_delta": 1.9073486328125e-06,
+      "cpu_dml_max_delta": 1.3113021850585938e-06,
+      "cpu_fallback_warnungen": 0,
+      "warnungsanzahl": 0,
+      "probe_10_durchlaeufe_s": 0.091417099989485,
+      "flop_zaehlung_form": "wie geladen",
+      "flops_batch1": 2506986240,
+      "flops_batch8": 20055889920,
+      "GFLOPs": 2.50698624,
+      "GMACs": 1.25349312,
+      "patch_MACs": 28901376.0,
+      "literatur_GMACs": 1.26,
+      "literatur_abweichung_rel": -0.005164190476190544,
+      "flop_aufschluesselung": {
+        "Global": {
+          "aten.convolution": 57802752,
+          "aten.addmm": 2091519744,
+          "aten.bmm": 357663744
+        },
+        "VisionTransformer.patch_embed": {
+          "aten.convolution": 57802752
+        },
+        "VisionTransformer": {
+          "aten.convolution": 57802752,
+          "aten.addmm": 2091519744,
+          "aten.bmm": 357663744
+        },
+        "VisionTransformer.patch_embed.proj": {
+          "aten.convolution": 57802752
+        },
+        "VisionTransformer.blocks.0": {
+          "aten.addmm": 174292992,
+          "aten.bmm": 29805312
+        },
+        "VisionTransformer.blocks.0.attn": {
+          "aten.addmm": 58097664,
+          "aten.bmm": 29805312
+        },
+        "VisionTransformer.blocks.0.attn.qkv": {
+          "aten.addmm": 43573248
+        },
+        "VisionTransformer.blocks": {
+          "aten.addmm": 2091515904,
+          "aten.bmm": 357663744
+        },
+        "VisionTransformer.blocks.0.attn.proj": {
+          "aten.addmm": 14524416
+        },
+        "VisionTransformer.blocks.0.mlp.fc1": {
+          "aten.addmm": 58097664
+        },
+        "VisionTransformer.blocks.0.mlp": {
+          "aten.addmm": 116195328
+        },
+        "VisionTransformer.blocks.0.mlp.fc2": {
+          "aten.addmm": 58097664
+        },
+        "VisionTransformer.blocks.1": {
+          "aten.addmm": 174292992,
+          "aten.bmm": 29805312
+        },
+        "VisionTransformer.blocks.1.attn": {
+          "aten.addmm": 58097664,
+          "aten.bmm": 29805312
+        },
+        "VisionTransformer.blocks.1.attn.qkv": {
+          "aten.addmm": 43573248
+        },
+        "VisionTransformer.blocks.1.attn.proj": {
+          "aten.addmm": 14524416
+        },
+        "VisionTransformer.blocks.1.mlp": {
+          "aten.addmm": 116195328
+        },
+        "VisionTransformer.blocks.1.mlp.fc1": {
+          "aten.addmm": 58097664
+        },
+        "VisionTransformer.blocks.1.mlp.fc2": {
+          "aten.addmm": 58097664
+        },
+        "VisionTransformer.blocks.2": {
+          "aten.addmm": 174292992,
+          "aten.bmm": 29805312
+        },
+        "VisionTransformer.blocks.2.attn": {
+          "aten.addmm": 58097664,
+          "aten.bmm": 29805312
+        },
+        "VisionTransformer.blocks.2.attn.qkv": {
+          "aten.addmm": 43573248
+        },
+        "VisionTransformer.blocks.2.attn.proj": {
+          "aten.addmm": 14524416
+        },
+        "VisionTransformer.blocks.2.mlp.fc1": {
+          "aten.addmm": 58097664
+        },
+        "VisionTransformer.blocks.2.mlp": {
+          "aten.addmm": 116195328
+        },
+        "VisionTransformer.blocks.2.mlp.fc2": {
+          "aten.addmm": 58097664
+        },
+        "VisionTransformer.blocks.3.attn": {
+          "aten.addmm": 58097664,
+          "aten.bmm": 29805312
+        },
+        "VisionTransformer.blocks.3.attn.qkv": {
+          "aten.addmm": 43573248
+        },
+        "VisionTransformer.blocks.3": {
+          "aten.addmm": 174292992,
+          "aten.bmm": 29805312
+        },
+        "VisionTransformer.blocks.3.attn.proj": {
+          "aten.addmm": 14524416
+        },
+        "VisionTransformer.blocks.3.mlp.fc1": {
+          "aten.addmm": 58097664
+        },
+        "VisionTransformer.blocks.3.mlp": {
+          "aten.addmm": 116195328
+        },
+        "VisionTransformer.blocks.3.mlp.fc2": {
+          "aten.addmm": 58097664
+        },
+        "VisionTransformer.blocks.4": {
+          "aten.addmm": 174292992,
+          "aten.bmm": 29805312
+        },
+        "VisionTransformer.blocks.4.attn.qkv": {
+          "aten.addmm": 43573248
+        },
+        "VisionTransformer.blocks.4.attn": {
+          "aten.addmm": 58097664,
+          "aten.bmm": 29805312
+        },
+        "VisionTransformer.blocks.4.attn.proj": {
+          "aten.addmm": 14524416
+        },
+        "VisionTransformer.blocks.4.mlp": {
+          "aten.addmm": 116195328
+        },
+        "VisionTransformer.blocks.4.mlp.fc1": {
+          "aten.addmm": 58097664
+        },
+        "VisionTransformer.blocks.4.mlp.fc2": {
+          "aten.addmm": 58097664
+        },
+        "VisionTransformer.blocks.5.attn.qkv": {
+          "aten.addmm": 43573248
+        },
+        "VisionTransformer.blocks.5": {
+          "aten.addmm": 174292992,
+          "aten.bmm": 29805312
+        },
+        "VisionTransformer.blocks.5.attn": {
+          "aten.addmm": 58097664,
+          "aten.bmm": 29805312
+        },
+        "VisionTransformer.blocks.5.attn.proj": {
+          "aten.addmm": 14524416
+        },
+        "VisionTransformer.blocks.5.mlp.fc1": {
+          "aten.addmm": 58097664
+        },
+        "VisionTransformer.blocks.5.mlp": {
+          "aten.addmm": 116195328
+        },
+        "VisionTransformer.blocks.5.mlp.fc2": {
+          "aten.addmm": 58097664
+        },
+        "VisionTransformer.blocks.6.attn": {
+          "aten.addmm": 58097664,
+          "aten.bmm": 29805312
+        },
+        "VisionTransformer.blocks.6.attn.qkv": {
+          "aten.addmm": 43573248
+        },
+        "VisionTransformer.blocks.6": {
+          "aten.addmm": 174292992,
+          "aten.bmm": 29805312
+        },
+        "VisionTransformer.blocks.6.attn.proj": {
+          "aten.addmm": 14524416
+        },
+        "VisionTransformer.blocks.6.mlp": {
+          "aten.addmm": 116195328
+        },
+        "VisionTransformer.blocks.6.mlp.fc1": {
+          "aten.addmm": 58097664
+        },
+        "VisionTransformer.blocks.6.mlp.fc2": {
+          "aten.addmm": 58097664
+        },
+        "VisionTransformer.blocks.7.attn": {
+          "aten.addmm": 58097664,
+          "aten.bmm": 29805312
+        },
+        "VisionTransformer.blocks.7": {
+          "aten.addmm": 174292992,
+          "aten.bmm": 29805312
+        },
+        "VisionTransformer.blocks.7.attn.qkv": {
+          "aten.addmm": 43573248
+        },
+        "VisionTransformer.blocks.7.attn.proj": {
+          "aten.addmm": 14524416
+        },
+        "VisionTransformer.blocks.7.mlp.fc1": {
+          "aten.addmm": 58097664
+        },
+        "VisionTransformer.blocks.7.mlp": {
+          "aten.addmm": 116195328
+        },
+        "VisionTransformer.blocks.7.mlp.fc2": {
+          "aten.addmm": 58097664
+        },
+        "VisionTransformer.blocks.8.attn": {
+          "aten.addmm": 58097664,
+          "aten.bmm": 29805312
+        },
+        "VisionTransformer.blocks.8.attn.qkv": {
+          "aten.addmm": 43573248
+        },
+        "VisionTransformer.blocks.8": {
+          "aten.addmm": 174292992,
+          "aten.bmm": 29805312
+        },
+        "VisionTransformer.blocks.8.attn.proj": {
+          "aten.addmm": 14524416
+        },
+        "VisionTransformer.blocks.8.mlp": {
+          "aten.addmm": 116195328
+        },
+        "VisionTransformer.blocks.8.mlp.fc1": {
+          "aten.addmm": 58097664
+        },
+        "VisionTransformer.blocks.8.mlp.fc2": {
+          "aten.addmm": 58097664
+        },
+        "VisionTransformer.blocks.9": {
+          "aten.addmm": 174292992,
+          "aten.bmm": 29805312
+        },
+        "VisionTransformer.blocks.9.attn": {
+          "aten.addmm": 58097664,
+          "aten.bmm": 29805312
+        },
+        "VisionTransformer.blocks.9.attn.qkv": {
+          "aten.addmm": 43573248
+        },
+        "VisionTransformer.blocks.9.attn.proj": {
+          "aten.addmm": 14524416
+        },
+        "VisionTransformer.blocks.9.mlp.fc1": {
+          "aten.addmm": 58097664
+        },
+        "VisionTransformer.blocks.9.mlp": {
+          "aten.addmm": 116195328
+        },
+        "VisionTransformer.blocks.9.mlp.fc2": {
+          "aten.addmm": 58097664
+        },
+        "VisionTransformer.blocks.10.attn.qkv": {
+          "aten.addmm": 43573248
+        },
+        "VisionTransformer.blocks.10": {
+          "aten.addmm": 174292992,
+          "aten.bmm": 29805312
+        },
+        "VisionTransformer.blocks.10.attn": {
+          "aten.addmm": 58097664,
+          "aten.bmm": 29805312
+        },
+        "VisionTransformer.blocks.10.attn.proj": {
+          "aten.addmm": 14524416
+        },
+        "VisionTransformer.blocks.10.mlp.fc1": {
+          "aten.addmm": 58097664
+        },
+        "VisionTransformer.blocks.10.mlp": {
+          "aten.addmm": 116195328
+        },
+        "VisionTransformer.blocks.10.mlp.fc2": {
+          "aten.addmm": 58097664
+        },
+        "VisionTransformer.blocks.11.attn.qkv": {
+          "aten.addmm": 43573248
+        },
+        "VisionTransformer.blocks.11.attn": {
+          "aten.addmm": 58097664,
+          "aten.bmm": 29805312
+        },
+        "VisionTransformer.blocks.11": {
+          "aten.addmm": 174292992,
+          "aten.bmm": 29805312
+        },
+        "VisionTransformer.blocks.11.attn.proj": {
+          "aten.addmm": 14524416
+        },
+        "VisionTransformer.blocks.11.mlp.fc1": {
+          "aten.addmm": 58097664
+        },
+        "VisionTransformer.blocks.11.mlp": {
+          "aten.addmm": 116195328
+        },
+        "VisionTransformer.blocks.11.mlp.fc2": {
+          "aten.addmm": 58097664
+        },
+        "VisionTransformer.head": {
+          "aten.addmm": 3840
+        }
+      },
+      "state_dict_bytes": 22160962,
+      "state_dict_MB": 22.160962,
+      "vorhandener_checkpoint_bytes": 22151490,
+      "checkpoint_typ": "vollständiger Trainingscheckpoint",
+      "basisdatei_bytes": null
+    },
+    "S-E6_lin": {
+      "modell": "S-E6",
+      "variante": "lin",
+      "state_sha256": "3dad67b86db2dfe218ed7a259de7ed91c614813babbfd779fcf3e80d45a97b2c",
+      "parameter": 5526346,
+      "trainierbar_training": 5526346,
+      "buffer_float32": 0,
+      "buffer_int64": 0,
+      "fp32_groesse_bytes": 22105384,
+      "fp32_groesse_MB": 22.105384,
+      "fp32_groesse_MiB": 21.081336975097656,
+      "lin_conv_max_delta": 1.1920928955078125e-06,
+      "cpu_dml_max_delta": 1.5497207641601562e-06,
+      "cpu_fallback_warnungen": 0,
+      "warnungsanzahl": 0,
+      "probe_10_durchlaeufe_s": 0.10415090003516525,
+      "flop_zaehlung_form": "wie geladen",
+      "flops_batch1": 2506986240,
+      "flops_batch8": 20055889920,
+      "GFLOPs": 2.50698624,
+      "GMACs": 1.25349312,
+      "patch_MACs": 28901376.0,
+      "literatur_GMACs": 1.26,
+      "literatur_abweichung_rel": -0.005164190476190544,
+      "flop_aufschluesselung": {
+        "Global": {
+          "aten.addmm": 2149322496,
+          "aten.bmm": 357663744
+        },
+        "VisionTransformer.patch_embed": {
+          "aten.addmm": 57802752
+        },
+        "VisionTransformer": {
+          "aten.addmm": 2149322496,
+          "aten.bmm": 357663744
+        },
+        "VisionTransformer.patch_embed.proj": {
+          "aten.addmm": 57802752
+        },
+        "VisionTransformer.blocks.0": {
+          "aten.addmm": 174292992,
+          "aten.bmm": 29805312
+        },
+        "VisionTransformer.blocks.0.attn": {
+          "aten.addmm": 58097664,
+          "aten.bmm": 29805312
+        },
+        "VisionTransformer.blocks.0.attn.qkv": {
+          "aten.addmm": 43573248
+        },
+        "VisionTransformer.blocks": {
+          "aten.addmm": 2091515904,
+          "aten.bmm": 357663744
+        },
+        "VisionTransformer.blocks.0.attn.proj": {
+          "aten.addmm": 14524416
+        },
+        "VisionTransformer.blocks.0.mlp.fc1": {
+          "aten.addmm": 58097664
+        },
+        "VisionTransformer.blocks.0.mlp": {
+          "aten.addmm": 116195328
+        },
+        "VisionTransformer.blocks.0.mlp.fc2": {
+          "aten.addmm": 58097664
+        },
+        "VisionTransformer.blocks.1": {
+          "aten.addmm": 174292992,
+          "aten.bmm": 29805312
+        },
+        "VisionTransformer.blocks.1.attn": {
+          "aten.addmm": 58097664,
+          "aten.bmm": 29805312
+        },
+        "VisionTransformer.blocks.1.attn.qkv": {
+          "aten.addmm": 43573248
+        },
+        "VisionTransformer.blocks.1.attn.proj": {
+          "aten.addmm": 14524416
+        },
+        "VisionTransformer.blocks.1.mlp": {
+          "aten.addmm": 116195328
+        },
+        "VisionTransformer.blocks.1.mlp.fc1": {
+          "aten.addmm": 58097664
+        },
+        "VisionTransformer.blocks.1.mlp.fc2": {
+          "aten.addmm": 58097664
+        },
+        "VisionTransformer.blocks.2": {
+          "aten.addmm": 174292992,
+          "aten.bmm": 29805312
+        },
+        "VisionTransformer.blocks.2.attn": {
+          "aten.addmm": 58097664,
+          "aten.bmm": 29805312
+        },
+        "VisionTransformer.blocks.2.attn.qkv": {
+          "aten.addmm": 43573248
+        },
+        "VisionTransformer.blocks.2.attn.proj": {
+          "aten.addmm": 14524416
+        },
+        "VisionTransformer.blocks.2.mlp.fc1": {
+          "aten.addmm": 58097664
+        },
+        "VisionTransformer.blocks.2.mlp": {
+          "aten.addmm": 116195328
+        },
+        "VisionTransformer.blocks.2.mlp.fc2": {
+          "aten.addmm": 58097664
+        },
+        "VisionTransformer.blocks.3.attn": {
+          "aten.addmm": 58097664,
+          "aten.bmm": 29805312
+        },
+        "VisionTransformer.blocks.3.attn.qkv": {
+          "aten.addmm": 43573248
+        },
+        "VisionTransformer.blocks.3": {
+          "aten.addmm": 174292992,
+          "aten.bmm": 29805312
+        },
+        "VisionTransformer.blocks.3.attn.proj": {
+          "aten.addmm": 14524416
+        },
+        "VisionTransformer.blocks.3.mlp.fc1": {
+          "aten.addmm": 58097664
+        },
+        "VisionTransformer.blocks.3.mlp": {
+          "aten.addmm": 116195328
+        },
+        "VisionTransformer.blocks.3.mlp.fc2": {
+          "aten.addmm": 58097664
+        },
+        "VisionTransformer.blocks.4": {
+          "aten.addmm": 174292992,
+          "aten.bmm": 29805312
+        },
+        "VisionTransformer.blocks.4.attn.qkv": {
+          "aten.addmm": 43573248
+        },
+        "VisionTransformer.blocks.4.attn": {
+          "aten.addmm": 58097664,
+          "aten.bmm": 29805312
+        },
+        "VisionTransformer.blocks.4.attn.proj": {
+          "aten.addmm": 14524416
+        },
+        "VisionTransformer.blocks.4.mlp": {
+          "aten.addmm": 116195328
+        },
+        "VisionTransformer.blocks.4.mlp.fc1": {
+          "aten.addmm": 58097664
+        },
+        "VisionTransformer.blocks.4.mlp.fc2": {
+          "aten.addmm": 58097664
+        },
+        "VisionTransformer.blocks.5.attn.qkv": {
+          "aten.addmm": 43573248
+        },
+        "VisionTransformer.blocks.5": {
+          "aten.addmm": 174292992,
+          "aten.bmm": 29805312
+        },
+        "VisionTransformer.blocks.5.attn": {
+          "aten.addmm": 58097664,
+          "aten.bmm": 29805312
+        },
+        "VisionTransformer.blocks.5.attn.proj": {
+          "aten.addmm": 14524416
+        },
+        "VisionTransformer.blocks.5.mlp.fc1": {
+          "aten.addmm": 58097664
+        },
+        "VisionTransformer.blocks.5.mlp": {
+          "aten.addmm": 116195328
+        },
+        "VisionTransformer.blocks.5.mlp.fc2": {
+          "aten.addmm": 58097664
+        },
+        "VisionTransformer.blocks.6.attn": {
+          "aten.addmm": 58097664,
+          "aten.bmm": 29805312
+        },
+        "VisionTransformer.blocks.6.attn.qkv": {
+          "aten.addmm": 43573248
+        },
+        "VisionTransformer.blocks.6": {
+          "aten.addmm": 174292992,
+          "aten.bmm": 29805312
+        },
+        "VisionTransformer.blocks.6.attn.proj": {
+          "aten.addmm": 14524416
+        },
+        "VisionTransformer.blocks.6.mlp": {
+          "aten.addmm": 116195328
+        },
+        "VisionTransformer.blocks.6.mlp.fc1": {
+          "aten.addmm": 58097664
+        },
+        "VisionTransformer.blocks.6.mlp.fc2": {
+          "aten.addmm": 58097664
+        },
+        "VisionTransformer.blocks.7.attn": {
+          "aten.addmm": 58097664,
+          "aten.bmm": 29805312
+        },
+        "VisionTransformer.blocks.7": {
+          "aten.addmm": 174292992,
+          "aten.bmm": 29805312
+        },
+        "VisionTransformer.blocks.7.attn.qkv": {
+          "aten.addmm": 43573248
+        },
+        "VisionTransformer.blocks.7.attn.proj": {
+          "aten.addmm": 14524416
+        },
+        "VisionTransformer.blocks.7.mlp.fc1": {
+          "aten.addmm": 58097664
+        },
+        "VisionTransformer.blocks.7.mlp": {
+          "aten.addmm": 116195328
+        },
+        "VisionTransformer.blocks.7.mlp.fc2": {
+          "aten.addmm": 58097664
+        },
+        "VisionTransformer.blocks.8.attn": {
+          "aten.addmm": 58097664,
+          "aten.bmm": 29805312
+        },
+        "VisionTransformer.blocks.8.attn.qkv": {
+          "aten.addmm": 43573248
+        },
+        "VisionTransformer.blocks.8": {
+          "aten.addmm": 174292992,
+          "aten.bmm": 29805312
+        },
+        "VisionTransformer.blocks.8.attn.proj": {
+          "aten.addmm": 14524416
+        },
+        "VisionTransformer.blocks.8.mlp": {
+          "aten.addmm": 116195328
+        },
+        "VisionTransformer.blocks.8.mlp.fc1": {
+          "aten.addmm": 58097664
+        },
+        "VisionTransformer.blocks.8.mlp.fc2": {
+          "aten.addmm": 58097664
+        },
+        "VisionTransformer.blocks.9": {
+          "aten.addmm": 174292992,
+          "aten.bmm": 29805312
+        },
+        "VisionTransformer.blocks.9.attn": {
+          "aten.addmm": 58097664,
+          "aten.bmm": 29805312
+        },
+        "VisionTransformer.blocks.9.attn.qkv": {
+          "aten.addmm": 43573248
+        },
+        "VisionTransformer.blocks.9.attn.proj": {
+          "aten.addmm": 14524416
+        },
+        "VisionTransformer.blocks.9.mlp.fc1": {
+          "aten.addmm": 58097664
+        },
+        "VisionTransformer.blocks.9.mlp": {
+          "aten.addmm": 116195328
+        },
+        "VisionTransformer.blocks.9.mlp.fc2": {
+          "aten.addmm": 58097664
+        },
+        "VisionTransformer.blocks.10.attn.qkv": {
+          "aten.addmm": 43573248
+        },
+        "VisionTransformer.blocks.10": {
+          "aten.addmm": 174292992,
+          "aten.bmm": 29805312
+        },
+        "VisionTransformer.blocks.10.attn": {
+          "aten.addmm": 58097664,
+          "aten.bmm": 29805312
+        },
+        "VisionTransformer.blocks.10.attn.proj": {
+          "aten.addmm": 14524416
+        },
+        "VisionTransformer.blocks.10.mlp.fc1": {
+          "aten.addmm": 58097664
+        },
+        "VisionTransformer.blocks.10.mlp": {
+          "aten.addmm": 116195328
+        },
+        "VisionTransformer.blocks.10.mlp.fc2": {
+          "aten.addmm": 58097664
+        },
+        "VisionTransformer.blocks.11.attn.qkv": {
+          "aten.addmm": 43573248
+        },
+        "VisionTransformer.blocks.11.attn": {
+          "aten.addmm": 58097664,
+          "aten.bmm": 29805312
+        },
+        "VisionTransformer.blocks.11": {
+          "aten.addmm": 174292992,
+          "aten.bmm": 29805312
+        },
+        "VisionTransformer.blocks.11.attn.proj": {
+          "aten.addmm": 14524416
+        },
+        "VisionTransformer.blocks.11.mlp.fc1": {
+          "aten.addmm": 58097664
+        },
+        "VisionTransformer.blocks.11.mlp": {
+          "aten.addmm": 116195328
+        },
+        "VisionTransformer.blocks.11.mlp.fc2": {
+          "aten.addmm": 58097664
+        },
+        "VisionTransformer.head": {
+          "aten.addmm": 3840
+        }
+      },
+      "state_dict_bytes": 22160962,
+      "state_dict_MB": 22.160962,
+      "vorhandener_checkpoint_bytes": 22151490,
+      "checkpoint_typ": "vollständiger Trainingscheckpoint",
+      "basisdatei_bytes": null
+    },
+    "S-E6_conv": {
+      "modell": "S-E6",
+      "variante": "conv",
+      "state_sha256": "3dad67b86db2dfe218ed7a259de7ed91c614813babbfd779fcf3e80d45a97b2c",
+      "parameter": 5526346,
+      "trainierbar_training": 5526346,
+      "buffer_float32": 0,
+      "buffer_int64": 0,
+      "fp32_groesse_bytes": 22105384,
+      "fp32_groesse_MB": 22.105384,
+      "fp32_groesse_MiB": 21.081336975097656,
+      "lin_conv_max_delta": 1.1920928955078125e-06,
+      "cpu_dml_max_delta": 1.9073486328125e-06,
+      "cpu_fallback_warnungen": 0,
+      "warnungsanzahl": 0,
+      "probe_10_durchlaeufe_s": 0.08570579998195171,
+      "flop_zaehlung_form": "wie geladen",
+      "flops_batch1": 2506986240,
+      "flops_batch8": 20055889920,
+      "GFLOPs": 2.50698624,
+      "GMACs": 1.25349312,
+      "patch_MACs": 28901376.0,
+      "literatur_GMACs": 1.26,
+      "literatur_abweichung_rel": -0.005164190476190544,
+      "flop_aufschluesselung": {
+        "Global": {
+          "aten.convolution": 57802752,
+          "aten.addmm": 2091519744,
+          "aten.bmm": 357663744
+        },
+        "VisionTransformer.patch_embed": {
+          "aten.convolution": 57802752
+        },
+        "VisionTransformer": {
+          "aten.convolution": 57802752,
+          "aten.addmm": 2091519744,
+          "aten.bmm": 357663744
+        },
+        "VisionTransformer.patch_embed.proj": {
+          "aten.convolution": 57802752
+        },
+        "VisionTransformer.blocks.0": {
+          "aten.addmm": 174292992,
+          "aten.bmm": 29805312
+        },
+        "VisionTransformer.blocks.0.attn": {
+          "aten.addmm": 58097664,
+          "aten.bmm": 29805312
+        },
+        "VisionTransformer.blocks.0.attn.qkv": {
+          "aten.addmm": 43573248
+        },
+        "VisionTransformer.blocks": {
+          "aten.addmm": 2091515904,
+          "aten.bmm": 357663744
+        },
+        "VisionTransformer.blocks.0.attn.proj": {
+          "aten.addmm": 14524416
+        },
+        "VisionTransformer.blocks.0.mlp.fc1": {
+          "aten.addmm": 58097664
+        },
+        "VisionTransformer.blocks.0.mlp": {
+          "aten.addmm": 116195328
+        },
+        "VisionTransformer.blocks.0.mlp.fc2": {
+          "aten.addmm": 58097664
+        },
+        "VisionTransformer.blocks.1": {
+          "aten.addmm": 174292992,
+          "aten.bmm": 29805312
+        },
+        "VisionTransformer.blocks.1.attn": {
+          "aten.addmm": 58097664,
+          "aten.bmm": 29805312
+        },
+        "VisionTransformer.blocks.1.attn.qkv": {
+          "aten.addmm": 43573248
+        },
+        "VisionTransformer.blocks.1.attn.proj": {
+          "aten.addmm": 14524416
+        },
+        "VisionTransformer.blocks.1.mlp": {
+          "aten.addmm": 116195328
+        },
+        "VisionTransformer.blocks.1.mlp.fc1": {
+          "aten.addmm": 58097664
+        },
+        "VisionTransformer.blocks.1.mlp.fc2": {
+          "aten.addmm": 58097664
+        },
+        "VisionTransformer.blocks.2": {
+          "aten.addmm": 174292992,
+          "aten.bmm": 29805312
+        },
+        "VisionTransformer.blocks.2.attn": {
+          "aten.addmm": 58097664,
+          "aten.bmm": 29805312
+        },
+        "VisionTransformer.blocks.2.attn.qkv": {
+          "aten.addmm": 43573248
+        },
+        "VisionTransformer.blocks.2.attn.proj": {
+          "aten.addmm": 14524416
+        },
+        "VisionTransformer.blocks.2.mlp.fc1": {
+          "aten.addmm": 58097664
+        },
+        "VisionTransformer.blocks.2.mlp": {
+          "aten.addmm": 116195328
+        },
+        "VisionTransformer.blocks.2.mlp.fc2": {
+          "aten.addmm": 58097664
+        },
+        "VisionTransformer.blocks.3.attn": {
+          "aten.addmm": 58097664,
+          "aten.bmm": 29805312
+        },
+        "VisionTransformer.blocks.3.attn.qkv": {
+          "aten.addmm": 43573248
+        },
+        "VisionTransformer.blocks.3": {
+          "aten.addmm": 174292992,
+          "aten.bmm": 29805312
+        },
+        "VisionTransformer.blocks.3.attn.proj": {
+          "aten.addmm": 14524416
+        },
+        "VisionTransformer.blocks.3.mlp.fc1": {
+          "aten.addmm": 58097664
+        },
+        "VisionTransformer.blocks.3.mlp": {
+          "aten.addmm": 116195328
+        },
+        "VisionTransformer.blocks.3.mlp.fc2": {
+          "aten.addmm": 58097664
+        },
+        "VisionTransformer.blocks.4": {
+          "aten.addmm": 174292992,
+          "aten.bmm": 29805312
+        },
+        "VisionTransformer.blocks.4.attn.qkv": {
+          "aten.addmm": 43573248
+        },
+        "VisionTransformer.blocks.4.attn": {
+          "aten.addmm": 58097664,
+          "aten.bmm": 29805312
+        },
+        "VisionTransformer.blocks.4.attn.proj": {
+          "aten.addmm": 14524416
+        },
+        "VisionTransformer.blocks.4.mlp": {
+          "aten.addmm": 116195328
+        },
+        "VisionTransformer.blocks.4.mlp.fc1": {
+          "aten.addmm": 58097664
+        },
+        "VisionTransformer.blocks.4.mlp.fc2": {
+          "aten.addmm": 58097664
+        },
+        "VisionTransformer.blocks.5.attn.qkv": {
+          "aten.addmm": 43573248
+        },
+        "VisionTransformer.blocks.5": {
+          "aten.addmm": 174292992,
+          "aten.bmm": 29805312
+        },
+        "VisionTransformer.blocks.5.attn": {
+          "aten.addmm": 58097664,
+          "aten.bmm": 29805312
+        },
+        "VisionTransformer.blocks.5.attn.proj": {
+          "aten.addmm": 14524416
+        },
+        "VisionTransformer.blocks.5.mlp.fc1": {
+          "aten.addmm": 58097664
+        },
+        "VisionTransformer.blocks.5.mlp": {
+          "aten.addmm": 116195328
+        },
+        "VisionTransformer.blocks.5.mlp.fc2": {
+          "aten.addmm": 58097664
+        },
+        "VisionTransformer.blocks.6.attn": {
+          "aten.addmm": 58097664,
+          "aten.bmm": 29805312
+        },
+        "VisionTransformer.blocks.6.attn.qkv": {
+          "aten.addmm": 43573248
+        },
+        "VisionTransformer.blocks.6": {
+          "aten.addmm": 174292992,
+          "aten.bmm": 29805312
+        },
+        "VisionTransformer.blocks.6.attn.proj": {
+          "aten.addmm": 14524416
+        },
+        "VisionTransformer.blocks.6.mlp": {
+          "aten.addmm": 116195328
+        },
+        "VisionTransformer.blocks.6.mlp.fc1": {
+          "aten.addmm": 58097664
+        },
+        "VisionTransformer.blocks.6.mlp.fc2": {
+          "aten.addmm": 58097664
+        },
+        "VisionTransformer.blocks.7.attn": {
+          "aten.addmm": 58097664,
+          "aten.bmm": 29805312
+        },
+        "VisionTransformer.blocks.7": {
+          "aten.addmm": 174292992,
+          "aten.bmm": 29805312
+        },
+        "VisionTransformer.blocks.7.attn.qkv": {
+          "aten.addmm": 43573248
+        },
+        "VisionTransformer.blocks.7.attn.proj": {
+          "aten.addmm": 14524416
+        },
+        "VisionTransformer.blocks.7.mlp.fc1": {
+          "aten.addmm": 58097664
+        },
+        "VisionTransformer.blocks.7.mlp": {
+          "aten.addmm": 116195328
+        },
+        "VisionTransformer.blocks.7.mlp.fc2": {
+          "aten.addmm": 58097664
+        },
+        "VisionTransformer.blocks.8.attn": {
+          "aten.addmm": 58097664,
+          "aten.bmm": 29805312
+        },
+        "VisionTransformer.blocks.8.attn.qkv": {
+          "aten.addmm": 43573248
+        },
+        "VisionTransformer.blocks.8": {
+          "aten.addmm": 174292992,
+          "aten.bmm": 29805312
+        },
+        "VisionTransformer.blocks.8.attn.proj": {
+          "aten.addmm": 14524416
+        },
+        "VisionTransformer.blocks.8.mlp": {
+          "aten.addmm": 116195328
+        },
+        "VisionTransformer.blocks.8.mlp.fc1": {
+          "aten.addmm": 58097664
+        },
+        "VisionTransformer.blocks.8.mlp.fc2": {
+          "aten.addmm": 58097664
+        },
+        "VisionTransformer.blocks.9": {
+          "aten.addmm": 174292992,
+          "aten.bmm": 29805312
+        },
+        "VisionTransformer.blocks.9.attn": {
+          "aten.addmm": 58097664,
+          "aten.bmm": 29805312
+        },
+        "VisionTransformer.blocks.9.attn.qkv": {
+          "aten.addmm": 43573248
+        },
+        "VisionTransformer.blocks.9.attn.proj": {
+          "aten.addmm": 14524416
+        },
+        "VisionTransformer.blocks.9.mlp.fc1": {
+          "aten.addmm": 58097664
+        },
+        "VisionTransformer.blocks.9.mlp": {
+          "aten.addmm": 116195328
+        },
+        "VisionTransformer.blocks.9.mlp.fc2": {
+          "aten.addmm": 58097664
+        },
+        "VisionTransformer.blocks.10.attn.qkv": {
+          "aten.addmm": 43573248
+        },
+        "VisionTransformer.blocks.10": {
+          "aten.addmm": 174292992,
+          "aten.bmm": 29805312
+        },
+        "VisionTransformer.blocks.10.attn": {
+          "aten.addmm": 58097664,
+          "aten.bmm": 29805312
+        },
+        "VisionTransformer.blocks.10.attn.proj": {
+          "aten.addmm": 14524416
+        },
+        "VisionTransformer.blocks.10.mlp.fc1": {
+          "aten.addmm": 58097664
+        },
+        "VisionTransformer.blocks.10.mlp": {
+          "aten.addmm": 116195328
+        },
+        "VisionTransformer.blocks.10.mlp.fc2": {
+          "aten.addmm": 58097664
+        },
+        "VisionTransformer.blocks.11.attn.qkv": {
+          "aten.addmm": 43573248
+        },
+        "VisionTransformer.blocks.11.attn": {
+          "aten.addmm": 58097664,
+          "aten.bmm": 29805312
+        },
+        "VisionTransformer.blocks.11": {
+          "aten.addmm": 174292992,
+          "aten.bmm": 29805312
+        },
+        "VisionTransformer.blocks.11.attn.proj": {
+          "aten.addmm": 14524416
+        },
+        "VisionTransformer.blocks.11.mlp.fc1": {
+          "aten.addmm": 58097664
+        },
+        "VisionTransformer.blocks.11.mlp": {
+          "aten.addmm": 116195328
+        },
+        "VisionTransformer.blocks.11.mlp.fc2": {
+          "aten.addmm": 58097664
+        },
+        "VisionTransformer.head": {
+          "aten.addmm": 3840
+        }
+      },
+      "state_dict_bytes": 22160962,
+      "state_dict_MB": 22.160962,
+      "vorhandener_checkpoint_bytes": 22151490,
+      "checkpoint_typ": "vollständiger Trainingscheckpoint",
+      "basisdatei_bytes": null
+    },
+    "R_standard": {
+      "modell": "R",
+      "variante": "standard",
+      "state_sha256": "d2a4cc83aa6fb4821e99526c57a8a4736b145bafad9022c992410257b837be0f",
+      "parameter": 11181642,
+      "trainierbar_training": 11181642,
+      "buffer_float32": 9600,
+      "buffer_int64": 20,
+      "fp32_groesse_bytes": 44765128,
+      "fp32_groesse_MB": 44.765128,
+      "fp32_groesse_MiB": 42.69135284423828,
+      "cpu_dml_max_delta": 1.71661376953125e-05,
+      "cpu_fallback_warnungen": 0,
+      "warnungsanzahl": 0,
+      "probe_10_durchlaeufe_s": 0.0338194000069052,
+      "flop_zaehlung_form": "wie geladen",
+      "flops_batch1": 3627132928,
+      "flops_batch8": 29017063424,
+      "GFLOPs": 3.627132928,
+      "GMACs": 1.813566464,
+      "patch_MACs": null,
+      "literatur_GMACs": 1.82,
+      "literatur_abweichung_rel": -0.0035349098901099607,
+      "flop_aufschluesselung": {
+        "Global": {
+          "aten.convolution": 3627122688,
+          "aten.addmm": 10240
+        },
+        "ResNet.conv1": {
+          "aten.convolution": 236027904
+        },
+        "ResNet": {
+          "aten.convolution": 3627122688,
+          "aten.addmm": 10240
+        },
+        "ResNet.layer1.0.conv1": {
+          "aten.convolution": 231211008
+        },
+        "ResNet.layer1.0": {
+          "aten.convolution": 462422016
+        },
+        "ResNet.layer1": {
+          "aten.convolution": 924844032
+        },
+        "ResNet.layer1.0.conv2": {
+          "aten.convolution": 231211008
+        },
+        "ResNet.layer1.1.conv1": {
+          "aten.convolution": 231211008
+        },
+        "ResNet.layer1.1": {
+          "aten.convolution": 462422016
+        },
+        "ResNet.layer1.1.conv2": {
+          "aten.convolution": 231211008
+        },
+        "ResNet.layer2.0": {
+          "aten.convolution": 359661568
+        },
+        "ResNet.layer2.0.conv1": {
+          "aten.convolution": 115605504
+        },
+        "ResNet.layer2": {
+          "aten.convolution": 822083584
+        },
+        "ResNet.layer2.0.conv2": {
+          "aten.convolution": 231211008
+        },
+        "ResNet.layer2.0.downsample.0": {
+          "aten.convolution": 12845056
+        },
+        "ResNet.layer2.0.downsample": {
+          "aten.convolution": 12845056
+        },
+        "ResNet.layer2.1.conv1": {
+          "aten.convolution": 231211008
+        },
+        "ResNet.layer2.1": {
+          "aten.convolution": 462422016
+        },
+        "ResNet.layer2.1.conv2": {
+          "aten.convolution": 231211008
+        },
+        "ResNet.layer3": {
+          "aten.convolution": 822083584
+        },
+        "ResNet.layer3.0.conv1": {
+          "aten.convolution": 115605504
+        },
+        "ResNet.layer3.0": {
+          "aten.convolution": 359661568
+        },
+        "ResNet.layer3.0.conv2": {
+          "aten.convolution": 231211008
+        },
+        "ResNet.layer3.0.downsample.0": {
+          "aten.convolution": 12845056
+        },
+        "ResNet.layer3.0.downsample": {
+          "aten.convolution": 12845056
+        },
+        "ResNet.layer3.1.conv1": {
+          "aten.convolution": 231211008
+        },
+        "ResNet.layer3.1": {
+          "aten.convolution": 462422016
+        },
+        "ResNet.layer3.1.conv2": {
+          "aten.convolution": 231211008
+        },
+        "ResNet.layer4.0.conv1": {
+          "aten.convolution": 115605504
+        },
+        "ResNet.layer4.0": {
+          "aten.convolution": 359661568
+        },
+        "ResNet.layer4": {
+          "aten.convolution": 822083584
+        },
+        "ResNet.layer4.0.conv2": {
+          "aten.convolution": 231211008
+        },
+        "ResNet.layer4.0.downsample.0": {
+          "aten.convolution": 12845056
+        },
+        "ResNet.layer4.0.downsample": {
+          "aten.convolution": 12845056
+        },
+        "ResNet.layer4.1": {
+          "aten.convolution": 462422016
+        },
+        "ResNet.layer4.1.conv1": {
+          "aten.convolution": 231211008
+        },
+        "ResNet.layer4.1.conv2": {
+          "aten.convolution": 231211008
+        },
+        "ResNet.fc": {
+          "aten.addmm": 10240
+        }
+      },
+      "state_dict_bytes": 44803262,
+      "state_dict_MB": 44.803262,
+      "vorhandener_checkpoint_bytes": 44803250,
+      "checkpoint_typ": "vollständiger Trainingscheckpoint",
+      "basisdatei_bytes": 46830571
+    }
+  },
+  "t2_form": "explizit",
+  "zaehlkonvention": "Matrixprodukte und Faltungen; 1 MAC = 2 FLOPs; keine elementweisen Operationen",
+  "lora_zusatz_MACs": 29048832,
+  "patch_MACs": 28901376,
+  "eingaben_sha256_vor": {
+    "T1": "d5455044f8299a6d5f2110e0ba719c6c47848b5e510ca67a93d88c3573f2b557",
+    "T2": "d5455044f8299a6d5f2110e0ba719c6c47848b5e510ca67a93d88c3573f2b557",
+    "S-E1": "fd51b61914969a95059bdf5c7ef5b65bcb4754df47e090762cf40e46a446096c",
+    "S-E6": "da7d0f95316b6b0f49d3d7e6ff1e188f27385898683d98f12156076a250903e5",
+    "R": "b75c77843e6428c14d104033ae1535de60e6d70c8639634fad41cbee6405a39a",
+    "vit_basis": "c867db91d3e12c6cbadabb610d73c24a546bf82d8c03a9fea34f43a712ddb0e9",
+    "manifest": "e358e55679f71b75902cf2a428032a5e44bbd4e68981227d83d7b9cc8e17ba73",
+    "resnet_basis": "f37072fd47e89c5e827621c5baffa7500819f7896bbacec160b1a16c560e07ec"
+  },
+  "eingaben_sha256_nach": {
+    "T1": "d5455044f8299a6d5f2110e0ba719c6c47848b5e510ca67a93d88c3573f2b557",
+    "T2": "d5455044f8299a6d5f2110e0ba719c6c47848b5e510ca67a93d88c3573f2b557",
+    "S-E1": "fd51b61914969a95059bdf5c7ef5b65bcb4754df47e090762cf40e46a446096c",
+    "S-E6": "da7d0f95316b6b0f49d3d7e6ff1e188f27385898683d98f12156076a250903e5",
+    "R": "b75c77843e6428c14d104033ae1535de60e6d70c8639634fad41cbee6405a39a",
+    "vit_basis": "c867db91d3e12c6cbadabb610d73c24a546bf82d8c03a9fea34f43a712ddb0e9",
+    "manifest": "e358e55679f71b75902cf2a428032a5e44bbd4e68981227d83d7b9cc8e17ba73",
+    "resnet_basis": "f37072fd47e89c5e827621c5baffa7500819f7896bbacec160b1a16c560e07ec"
+  }
+}

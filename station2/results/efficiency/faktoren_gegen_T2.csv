@@ -1,0 +1,4 @@
+modell,k_parameter,k_fp32,k_MACs,k_latenz_cpu_b1,k_latenz_gpu_b1,k_durchsatz_cpu_b16,k_durchsatz_gpu_b16,k_gpu_speicher_b16
+S-E6_conv,15.53,15.53,14.01,9.08,2.23,12.15,8.08,4.24
+S-E6_lin,15.53,15.53,14.01,9.39,1.99,13.12,7.55,4.24
+R_standard,7.67,7.67,9.68,7.08,8.05,9.31,20.55,8.45

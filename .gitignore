@@ -16,6 +16,11 @@
 /tools/*
 !/tools/*.py
 
+# Station 1: nur das finale Paper von Meilenstein 1
+!/bericht/
+/bericht/*
+!/bericht/Meilenstein1_Issa_Alturk.pdf
+
 # Datensatz: nur Listen und Beschreibungen ohne Bilder
 !/data/
 /data/*
@@ -68,6 +73,28 @@
 /results/praktikum1_station1_adaptation/diagramme_qualitaetskontrolle_20261125/*
 !/results/praktikum1_station1_adaptation/diagramme_qualitaetskontrolle_20261125/PRUEFBERICHT.md
 
+# Station 2: Code, Konfiguration, kompakte Ergebnistabellen, Dokumentation und finale PDF
+# Rohdaten (Checkpoints, Startzustände, Teacher-Logits, Vorhersagen, Messblöcke) bleiben lokal.
+!/station2/
+/station2/*
+!/station2/README.md
+!/station2/requirements.txt
+!/station2/src/
+/station2/src/*
+!/station2/src/*.py
+!/station2/configs/
+/station2/configs/*
+!/station2/configs/*.txt
+!/station2/bericht/
+/station2/bericht/*
+!/station2/bericht/STATION2_DOKUMENTATION.md
+!/station2/bericht/Meilenstein2_Issa_Alturk.pdf
+!/station2/results/
+/station2/results/*
+!/station2/results/training/
+!/station2/results/evaluation/
+!/station2/results/efficiency/
+
 # Ab hier gilt immer: nicht hochladen, auch nicht in freigegebenen Ordnern
 __pycache__/
 *.pyc
@@ -85,6 +112,10 @@ __pycache__/
 *.safetensors
 *.zip
 *.parquet
+*.bin
+*.npy
+*.npz
+*.onnx
 
 # Bilder aus Datensätzen (die Diagramme sind PNG und PDF)
 *.jpg

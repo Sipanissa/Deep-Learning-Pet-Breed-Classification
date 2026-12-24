@@ -1,0 +1,23 @@
+{
+  "methodik": "18A",
+  "erstellt_utc": "2026-12-23T02:17:34.150637+00:00",
+  "pilot_sha256": {
+    "bloecke/cpu_T1_getrennt_b16_d1.json": "49ffc742a26c2017de832e0ffbb51dbb5ccc4538e82f06511d994230bda98091",
+    "bloecke/cpu_T1_getrennt_b1_d1.json": "4235325ace6206d88a5c8db61d58f9f6856ca5b976cb89d7512e26f819247bb6",
+    "bloecke/cpu_T1_getrennt_b32_d1.json": "1c5e095d65be167c17767939735401deed00a0f0555205d822dbf4df50a2dcab",
+    "bloecke/cpu_T1_getrennt_b8_d1.json": "c898240a0668b58a3ea3a5216e615901d2b22f38b6a31d16846d047eefae734c",
+    "bloecke/dml_S-E6_lin_b1_d1.json": "2624b41689e47da2491a0165749acf505ae0a3583952f45e820523fa0bf97496",
+    "bloecke/dml_T1_getrennt_b1_d1.json": "b5a0ef8f96fac2bf65c4be8cce085da67ca3ca22d3a57de320d3f7b5485f32c3",
+    "modelle_statisch.json": "48180a67de07c4ca2766ca388ab4dc74a52e83dea7ec4356988333b7e84efa0a",
+    "protokoll.json": "0db506676dc3c69ed6670329c83b5b14a4848b2a33292a1734282b8c60a5474e"
+  },
+  "energieschema": "GUID des Energieschemas: 381b4222-f694-41f0-9685-ff5bb260df2e  (Ausbalanciert)",
+  "kontroll_einzel_n": 20,
+  "kontroll_toleranz": 0.05,
+  "kopiermessung_n": 100,
+  "asynchrone_diagnose_n": 200,
+  "asynchrone_diagnose_nur_batch1": true,
+  "statische_messung_sha256": "98793d361b4c01238d81e2b9a539327fda277dcf9f90b365510749315bd864c8",
+  "benchmark_sha256": "c61d6535f03f231cf43040370d46db4f005308493c2351a4baa699300af723cf",
+  "modell_loader_sha256": "eba01e3bd6e4c2a264346f78c8e175a8359e0bc30558ad6e54b6bebd86dba52f"
+}
