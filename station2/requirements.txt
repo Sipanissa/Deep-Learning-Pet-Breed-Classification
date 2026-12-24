@@ -1,0 +1,16 @@
+# Station 2 (Knowledge Distillation). Python 3.11.9, Windows 11, AMD-GPU über DirectML.
+# Versionen wie in der Projektumgebung, mit der alle Ergebnisse erzeugt wurden.
+# Installation mit festgehaltenem PyTorch-Stand:
+#   python -m pip install -c station2/configs/constraints_torch_directml.txt -r station2/requirements.txt
+torch==2.4.1
+torchvision==0.19.1
+torch-directml==0.2.5.dev240914
+numpy==2.4.6
+pillow==12.3.0
+scipy==1.17.1
+matplotlib==3.11.2
+timm==1.0.32
+safetensors==0.8.0
+# Abhängigkeiten von timm, in der Projektumgebung in diesen Versionen
+PyYAML==6.0.3
+huggingface_hub==2.3.0

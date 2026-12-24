@@ -1,0 +1,26 @@
+{
+  "status": "statisch_abgeschlossen",
+  "start_utc": "2026-12-23T02:17:06.472243+00:00",
+  "ende_utc": "2026-12-23T02:17:34.145062+00:00",
+  "herkunft": {
+    "python": "3.11.9",
+    "os": "Windows-10-10.0.26300-SP0",
+    "threads": 8,
+    "interop_threads": 1,
+    "gpu": "AMD Radeon RX 6600\u0000",
+    "pakete": {
+      "torch": "2.4.1",
+      "torchvision": "0.19.1",
+      "torch-directml": "0.2.5.dev240914",
+      "timm": "1.0.32",
+      "numpy": "2.4.6",
+      "safetensors": "0.8.0"
+    },
+    "git_commit": "9e4b780ca472346527592425a2d411cd7e17d65c",
+    "git_dirty": true,
+    "skript_sha256": "eba01e3bd6e4c2a264346f78c8e175a8359e0bc30558ad6e54b6bebd86dba52f",
+    "energieschema": "GUID des Energieschemas: 381b4222-f694-41f0-9685-ff5bb260df2e  (Ausbalanciert)",
+    "standby": "GUID des Energieschemas: 381b4222-f694-41f0-9685-ff5bb260df2e  (Ausbalanciert)\n  GUID-Alias: SCHEME_BALANCED\n  GUID der Untergruppe: 238c9fa8-0aad-41ed-83f4-97be242c8f20  (Energie sparen)\n    GUID-Alias: SUB_SLEEP\n    GUID der Energieeinstellung: 29f6c1db-86da-48c5-9fdb-f2b67b1f44da  (Deaktivierung nach)\n      GUID-Alias: STANDBYIDLE\n      Minimum der m”glichen Einstellung: 0x00000000\n      Maximum der m”glichen Einstellung: 0xffffffff\n      Schrittweise Erh”hung der m”glichen Einstellungen: 0x00000001\n      Einheiten der m”glichen Einstellungen: Sekunden\n    Index der aktuellen Wechselstromeinstellung: 0x00000000\n    Index der aktuellen Gleichstromeinstellung: 0x00000258"
+  },
+  "benchmark_hinweis": "Nur kurze DML-Funktionsprobe, keine offiziellen Laufzeitmessungen"
+}

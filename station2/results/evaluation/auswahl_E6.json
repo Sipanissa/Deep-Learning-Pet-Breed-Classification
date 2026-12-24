@@ -1,0 +1,543 @@
+{
+  "station": "Station 2: Knowledge Distillation ViT-B/16 LoRA r4 -> DeiT-Tiny/16",
+  "auswahlzeitpunkt_utc": "2026-12-22T23:02:08+00:00",
+  "auswertung_validierung": "SCHRITT11_HAUPTTRAINING_AUSWERTUNG.md (22.12.2026)",
+  "freigabe_auswahl": "durch die Autoren am 23.12.2026",
+  "oxford_test_verwendet": false,
+  "regel": {
+    "text": "Final ist die KD-Konfiguration (E2-E6) mit der höchsten mittleren Val-Macro-F1 über die drei Seeds 42, 123, 2026. Bei Gleichstand (Differenz der Mittelwerte < 0,001) entscheidet die kleinere Stichproben-Standardabweichung (ddof = 1).",
+    "kriterium": "mittlere val_macro_f1 der besten Epoche je Lauf (float64)",
+    "beste_epoche_je_lauf": "maximale val_macro_f1, bei Gleichstand die früheste Epoche (kein Early Stopping, 20 Epochen)",
+    "kandidaten": [
+      "E2",
+      "E3",
+      "E4",
+      "E5",
+      "E6"
+    ],
+    "baseline": "E1",
+    "gleichstand_schwelle": 0.001,
+    "standardabweichung": "Stichprobe, ddof = 1",
+    "festgelegt_in": [
+      "station2/bericht/SCHRITT4_VERSUCHSPLAN.md Abschnitt 9, Punkt 5",
+      "station2/bericht/SCHRITT5_IMPLEMENTIERUNGSPLAN.md Abschnitt 7.1"
+    ],
+    "festgelegt_vor": "Hauptläufen und Oxford-Test"
+  },
+  "datengrundlage": {
+    "val_csv": "data/dataset_expansion/augmented_versions/20261106T110038Z_15000/val.csv",
+    "val_csv_sha256": "4f4a266f61fc7319d521c244957734dcb6c7726d5f6a1c2cc6817831e8ce6819",
+    "val_bilder": 1233
+  },
+  "experimente": {
+    "E1": {
+      "kd_alpha": 0.0,
+      "temperature": null,
+      "rolle": "Baseline ohne KD (nicht wählbar)",
+      "seeds": [
+        42,
+        123,
+        2026
+      ],
+      "val_macro_f1": {
+        "werte": [
+          0.9422366885998656,
+          0.9563249061263294,
+          0.9391939863422204
+        ],
+        "mittelwert": 0.9459185270228051,
+        "sd_ddof1": 0.009139696591893473,
+        "minimum": 0.9391939863422204,
+        "maximum": 0.9563249061263294
+      },
+      "val_accuracy": {
+        "werte": [
+          0.9464720194647201,
+          0.9570154095701541,
+          0.9448499594484996
+        ],
+        "mittelwert": 0.9494457961611246,
+        "sd_ddof1": 0.0066054564600544026,
+        "minimum": 0.9448499594484996,
+        "maximum": 0.9570154095701541
+      },
+      "val_correct": {
+        "werte": [
+          1167,
+          1180,
+          1165
+        ],
+        "mittelwert": 1170.6666666666667,
+        "sd_ddof1": 8.144527815247077,
+        "minimum": 1165,
+        "maximum": 1180
+      },
+      "val_loss": {
+        "werte": [
+          0.2999244075010184,
+          0.2163522671213236,
+          0.269089745675438
+        ],
+        "mittelwert": 0.26178880676592664,
+        "sd_ddof1": 0.04226172551649028,
+        "minimum": 0.2163522671213236,
+        "maximum": 0.2999244075010184
+      },
+      "best_epoch": [
+        11,
+        14,
+        17
+      ]
+    },
+    "E2": {
+      "kd_alpha": 0.25,
+      "temperature": 4.0,
+      "rolle": "KD-Kandidat",
+      "seeds": [
+        42,
+        123,
+        2026
+      ],
+      "val_macro_f1": {
+        "werte": [
+          0.9641879204671175,
+          0.9656365340279157,
+          0.9639859847634934
+        ],
+        "mittelwert": 0.9646034797528422,
+        "sd_ddof1": 0.0009003306939870851,
+        "minimum": 0.9639859847634934,
+        "maximum": 0.9656365340279157
+      },
+      "val_accuracy": {
+        "werte": [
+          0.9635036496350365,
+          0.9659367396593674,
+          0.9635036496350365
+        ],
+        "mittelwert": 0.9643146796431469,
+        "sd_ddof1": 0.0014047451805100366,
+        "minimum": 0.9635036496350365,
+        "maximum": 0.9659367396593674
+      },
+      "val_correct": {
+        "werte": [
+          1188,
+          1191,
+          1188
+        ],
+        "mittelwert": 1189,
+        "sd_ddof1": 1.7320508075688772,
+        "minimum": 1188,
+        "maximum": 1191
+      },
+      "val_loss": {
+        "werte": [
+          0.13386397686124524,
+          0.1352816419970525,
+          0.13026558140720282
+        ],
+        "mittelwert": 0.13313706675516684,
+        "sd_ddof1": 0.002585829593573397,
+        "minimum": 0.13026558140720282,
+        "maximum": 0.1352816419970525
+      },
+      "best_epoch": [
+        5,
+        16,
+        14
+      ]
+    },
+    "E3": {
+      "kd_alpha": 0.5,
+      "temperature": 4.0,
+      "rolle": "KD-Kandidat",
+      "seeds": [
+        42,
+        123,
+        2026
+      ],
+      "val_macro_f1": {
+        "werte": [
+          0.9668855338207043,
+          0.9651993405833321,
+          0.9593397684927009
+        ],
+        "mittelwert": 0.9638082142989124,
+        "sd_ddof1": 0.003960564082391197,
+        "minimum": 0.9593397684927009,
+        "maximum": 0.9668855338207043
+      },
+      "val_accuracy": {
+        "werte": [
+          0.9659367396593674,
+          0.9651257096512571,
+          0.9610705596107056
+        ],
+        "mittelwert": 0.9640443363071101,
+        "sd_ddof1": 0.0026070967183003282,
+        "minimum": 0.9610705596107056,
+        "maximum": 0.9659367396593674
+      },
+      "val_correct": {
+        "werte": [
+          1191,
+          1190,
+          1185
+        ],
+        "mittelwert": 1188.6666666666667,
+        "sd_ddof1": 3.2145502536643185,
+        "minimum": 1185,
+        "maximum": 1191
+      },
+      "val_loss": {
+        "werte": [
+          0.12949342087261675,
+          0.12833844406858075,
+          0.15081726610116716
+        ],
+        "mittelwert": 0.13621637701412156,
+        "sd_ddof1": 0.012657921016249902,
+        "minimum": 0.12833844406858075,
+        "maximum": 0.15081726610116716
+      },
+      "best_epoch": [
+        12,
+        14,
+        3
+      ]
+    },
+    "E4": {
+      "kd_alpha": 0.75,
+      "temperature": 4.0,
+      "rolle": "KD-Kandidat",
+      "seeds": [
+        42,
+        123,
+        2026
+      ],
+      "val_macro_f1": {
+        "werte": [
+          0.9674654195026233,
+          0.9677324406237287,
+          0.9672279404169272
+        ],
+        "mittelwert": 0.9674752668477598,
+        "sd_ddof1": 0.00025239422006131864,
+        "minimum": 0.9672279404169272,
+        "maximum": 0.9677324406237287
+      },
+      "val_accuracy": {
+        "werte": [
+          0.9667477696674777,
+          0.9659367396593674,
+          0.9667477696674777
+        ],
+        "mittelwert": 0.966477426331441,
+        "sd_ddof1": 0.0004682483935033028,
+        "minimum": 0.9659367396593674,
+        "maximum": 0.9667477696674777
+      },
+      "val_correct": {
+        "werte": [
+          1192,
+          1191,
+          1192
+        ],
+        "mittelwert": 1191.6666666666667,
+        "sd_ddof1": 0.5773502691896257,
+        "minimum": 1191,
+        "maximum": 1192
+      },
+      "val_loss": {
+        "werte": [
+          0.13251012043131627,
+          0.1407184887734836,
+          0.1390335061961282
+        ],
+        "mittelwert": 0.13742070513364268,
+        "sd_ddof1": 0.004335340028249174,
+        "minimum": 0.13251012043131627,
+        "maximum": 0.1407184887734836
+      },
+      "best_epoch": [
+        5,
+        13,
+        13
+      ]
+    },
+    "E5": {
+      "kd_alpha": 0.5,
+      "temperature": 2.0,
+      "rolle": "KD-Kandidat",
+      "seeds": [
+        42,
+        123,
+        2026
+      ],
+      "val_macro_f1": {
+        "werte": [
+          0.9626317030163086,
+          0.9633779830432989,
+          0.961532411575055
+        ],
+        "mittelwert": 0.9625140325448875,
+        "sd_ddof1": 0.0009283955331551143,
+        "minimum": 0.961532411575055,
+        "maximum": 0.9633779830432989
+      },
+      "val_accuracy": {
+        "werte": [
+          0.9643146796431468,
+          0.9626926196269262,
+          0.9610705596107056
+        ],
+        "mittelwert": 0.9626926196269262,
+        "sd_ddof1": 0.0016220600162205612,
+        "minimum": 0.9610705596107056,
+        "maximum": 0.9643146796431468
+      },
+      "val_correct": {
+        "werte": [
+          1189,
+          1187,
+          1185
+        ],
+        "mittelwert": 1187,
+        "sd_ddof1": 2.0,
+        "minimum": 1185,
+        "maximum": 1189
+      },
+      "val_loss": {
+        "werte": [
+          0.14611003741422565,
+          0.11861601502718426,
+          0.14250401901768556
+        ],
+        "mittelwert": 0.13574335715303182,
+        "sd_ddof1": 0.014941895073615019,
+        "minimum": 0.11861601502718426,
+        "maximum": 0.14611003741422565
+      },
+      "best_epoch": [
+        17,
+        5,
+        17
+      ]
+    },
+    "E6": {
+      "kd_alpha": 0.5,
+      "temperature": 8.0,
+      "rolle": "KD-Kandidat",
+      "seeds": [
+        42,
+        123,
+        2026
+      ],
+      "val_macro_f1": {
+        "werte": [
+          0.969190100923275,
+          0.9692581185401075,
+          0.9689445415754042
+        ],
+        "mittelwert": 0.9691309203462622,
+        "sd_ddof1": 0.0001649526711508361,
+        "minimum": 0.9689445415754042,
+        "maximum": 0.9692581185401075
+      },
+      "val_accuracy": {
+        "werte": [
+          0.967558799675588,
+          0.9683698296836983,
+          0.9683698296836983
+        ],
+        "mittelwert": 0.9680994863476615,
+        "sd_ddof1": 0.00046824839350336693,
+        "minimum": 0.967558799675588,
+        "maximum": 0.9683698296836983
+      },
+      "val_correct": {
+        "werte": [
+          1193,
+          1194,
+          1194
+        ],
+        "mittelwert": 1193.6666666666667,
+        "sd_ddof1": 0.5773502691896257,
+        "minimum": 1193,
+        "maximum": 1194
+      },
+      "val_loss": {
+        "werte": [
+          0.12326586368854028,
+          0.12320325430709225,
+          0.13514404429692325
+        ],
+        "mittelwert": 0.12720438743085194,
+        "sd_ddof1": 0.006876015804728525,
+        "minimum": 0.12320325430709225,
+        "maximum": 0.13514404429692325
+      },
+      "best_epoch": [
+        13,
+        13,
+        14
+      ]
+    }
+  },
+  "rangfolge": [
+    {
+      "rang": 1,
+      "experiment": "E6",
+      "mittelwert": 0.9691309203462622,
+      "sd_ddof1": 0.0001649526711508361
+    },
+    {
+      "rang": 2,
+      "experiment": "E4",
+      "mittelwert": 0.9674752668477598,
+      "sd_ddof1": 0.00025239422006131864
+    },
+    {
+      "rang": 3,
+      "experiment": "E2",
+      "mittelwert": 0.9646034797528422,
+      "sd_ddof1": 0.0009003306939870851
+    },
+    {
+      "rang": 4,
+      "experiment": "E3",
+      "mittelwert": 0.9638082142989124,
+      "sd_ddof1": 0.003960564082391197
+    },
+    {
+      "rang": 5,
+      "experiment": "E5",
+      "mittelwert": 0.9625140325448875,
+      "sd_ddof1": 0.0009283955331551143
+    }
+  ],
+  "gleichstandsregel": {
+    "platz_1": "E6",
+    "platz_2": "E4",
+    "differenz_mittelwerte": 0.0016556534985024962,
+    "schwelle": 0.001,
+    "gleichstand": false,
+    "angewendet": false,
+    "ergebnis": "kein Gleichstand (Differenz >= 0,001); Auswahl allein nach dem Mittelwert. E6 hätte auch die kleinere SD."
+  },
+  "ausgewaehlt": {
+    "experiment": "E6",
+    "kd_alpha": 0.5,
+    "temperature": 8.0,
+    "val_macro_f1_mittelwert": 0.9691309203462622,
+    "val_macro_f1_sd": 0.0001649526711508361,
+    "checkpoints": [
+      {
+        "seed": 42,
+        "checkpoint": "station2/results/main/E6/seed_42/best.pt",
+        "checkpoint_sha256": "da7d0f95316b6b0f49d3d7e6ff1e188f27385898683d98f12156076a250903e5",
+        "state_sha256": "3dad67b86db2dfe218ed7a259de7ed91c614813babbfd779fcf3e80d45a97b2c",
+        "best_epoch": 13,
+        "val_macro_f1": 0.969190100923275,
+        "val_accuracy": 0.967558799675588,
+        "val_correct": 1193,
+        "val_loss": 0.12326586368854028
+      },
+      {
+        "seed": 123,
+        "checkpoint": "station2/results/main/E6/seed_123/best.pt",
+        "checkpoint_sha256": "927642933788aa7566e0ffe42fc1395d920756c07f07a5234cddae629140f204",
+        "state_sha256": "53bafb092a81ac9386532410417718ee0487677befad2cdeb0518904c50cbf7e",
+        "best_epoch": 13,
+        "val_macro_f1": 0.9692581185401075,
+        "val_accuracy": 0.9683698296836983,
+        "val_correct": 1194,
+        "val_loss": 0.12320325430709225
+      },
+      {
+        "seed": 2026,
+        "checkpoint": "station2/results/main/E6/seed_2026/best.pt",
+        "checkpoint_sha256": "87fcccccf6a9c31765849a54e4416521a42502d5a04cddb8a1fe21c0917d2e1f",
+        "state_sha256": "411613e94c788c5e42c27fa3b2faa31cdb12833aece637f61d8caffcb9723077",
+        "best_epoch": 14,
+        "val_macro_f1": 0.9689445415754042,
+        "val_accuracy": 0.9683698296836983,
+        "val_correct": 1194,
+        "val_loss": 0.13514404429692325
+      }
+    ]
+  },
+  "teacher_referenz": {
+    "checkpoint": "results/20261106T110038Z_15000/seed_42/vit_b16_lora_r4/best_lora.pt",
+    "checkpoint_sha256": "d5455044f8299a6d5f2110e0ba719c6c47848b5e510ca67a93d88c3573f2b557",
+    "val_accuracy": 0.9716139497161393,
+    "val_correct": 1198,
+    "val_macro_f1": 0.9773479941128906,
+    "val_loss": 0.11022473434484824,
+    "quelle": "SCHRITT6_4_TEACHER_PRUEFBERICHT.md"
+  },
+  "geschlossene_luecke": {
+    "formel": "(F1_E* - F1_E1) / (F1_Teacher - F1_E1)",
+    "methode_plan": "je Seed berechnet, dann gemittelt (SCHRITT5 Abschnitt 7.3)",
+    "je_seed": [
+      0.7676562272345753,
+      0.6151908997405842,
+      0.7797491527496535
+    ],
+    "mittel_der_anteile": 0.7208654265749377,
+    "anteil_der_mittelwerte": 0.7385551036205613,
+    "hinweis": "Der Teacher ist ein einzelner Lauf (Seed 42) und für alle Seeds gleich. Mittel der Anteile und Anteil der Mittelwerte unterscheiden sich, weil der Nenner je Seed verschieden ist."
+  },
+  "zusaetzlich_richtig_erkannte_val_bilder_gegen_E1": {
+    "E2": {
+      "je_seed": [
+        21,
+        11,
+        23
+      ],
+      "mittelwert": 18.333333333333332
+    },
+    "E3": {
+      "je_seed": [
+        24,
+        10,
+        20
+      ],
+      "mittelwert": 18
+    },
+    "E4": {
+      "je_seed": [
+        25,
+        11,
+        27
+      ],
+      "mittelwert": 21
+    },
+    "E5": {
+      "je_seed": [
+        22,
+        7,
+        20
+      ],
+      "mittelwert": 16.333333333333332
+    },
+    "E6": {
+      "je_seed": [
+        26,
+        14,
+        29
+      ],
+      "mittelwert": 23
+    }
+  },
+  "zusaetzlich_richtig_erkannte_val_bilder_E6_gegen_E4": {
+    "je_seed": [
+      1,
+      3,
+      2
+    ],
+    "mittelwert": 2
+  },
+  "naechster_schritt": "einmalige Auswertung aller 18 best.pt auf dem Oxford-Test (999 Bilder) nach SCHRITT4 Abschnitt 9, Punkt 6, erst nach Freigabe"
+}
